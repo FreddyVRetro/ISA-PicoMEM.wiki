@@ -14,6 +14,8 @@ The Main Menu display the detected System (Before upgrade) RAM, and the Detected
 
 ## Advanced:
 
+## Other Infos:
+
 The PicoMEM BIOS Still contains some menu/Item not Active :
 
 Advanced:
