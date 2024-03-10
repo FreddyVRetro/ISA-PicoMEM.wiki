@@ -1,20 +1,20 @@
 
 
-## Main Menu:
+## Main Menu
 
 The Main Menu display the detected System (Before upgrade) RAM, and the Detected Hardware IRQ.
 
 * Fast Boot : Reduce the Wait time for the BIOS Setup and Boot when On
 
-## Memory Menu:
+## Memory Menu
 
 ## Disk Menu:
 
 ! Can Work only if the MicroSD is inserted and Detected.
 
-## Advanced:
+## Advanced
 
-## Other Infos:
+## Other Infos
 
 The PicoMEM BIOS Still contains some menu/Item not Active :
 
