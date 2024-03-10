@@ -18,6 +18,13 @@ The Main Menu display the detected System (Before upgrade) RAM, and the Detected
 
 The PicoMEM BIOS Still contains some menu/Item not Active :
 
+
+Memory:
+- ROM File not implemented yet.
+
+Disk:
+- Boot HDD Number not implemented Yet
+
 Advanced:
 - SD Speed and PSRAM Speed are not active, they will allow to adjust the respective devices clock frequency to adapt to different components.
 
