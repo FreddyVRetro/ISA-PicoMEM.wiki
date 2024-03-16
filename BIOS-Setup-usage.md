@@ -8,7 +8,7 @@ The Main Menu display the detected System (Before upgrade) RAM, and the Detected
 
 ## Memory Menu (RAM Expansion)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=50% width=50% ></a>
 
 In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.
 The PC Memory is divided in Segment (Block of 64Kb of Memory), and the PicoMEM can extend it in Block of 16Kb.
