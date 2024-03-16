@@ -26,9 +26,18 @@ The PicoMEM can use the 128Kb of the Pi Pico internal RAM or an external Memory 
 The Pico RAM is fast enaugh to have the RAM Emulated with No Wait State on the ISA Bus.
 To Have the PSRAM (8Mb) working, Wait Stated are added to the Memory Read/Write, then, RAM emulation using the PSRAM is slower.
 
-How can I extend the PC Memory:
- -Add EMS : You need to select an I/O Port for the EMS and a base Address. EMS can be used only if the Segment D or E are available.
+How can I extend the PC Memory?
+
+- Add EMS: You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_). 
+
+EMS can be used only if the Segment D or E are available.
 The PicoMEM emulate the LOTech EMS Board, then, to use EMS, you will have to install the LTEMM or PMEMM Driver.
+
+- Add Conventionnal / UMA : This is done with the _**PM RAM Extention**_ and _**PSRAM Extention**_ Options. 
+
+You can select if you want to extend only with fast memory or extend all the PC RAM.
+
+- _**Exclude Video Segment**_ : EGA and VGA Memory (In Segment A) may not be detected by the PicoMEM. to avoid Conflict, you MUST Have this option On if you don't use a MDA or CGA Video card.
 
 
 ## Disk Menu (HDD/Floppy images)
