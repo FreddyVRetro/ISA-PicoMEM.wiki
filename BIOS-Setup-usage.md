@@ -8,7 +8,11 @@ The Main Menu display the detected System (Before upgrade) RAM, and the Detected
 
 ## Memory Menu
 
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
+
 ## Disk Menu:
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=40% width=40% ></a>
+
 
 ! Can Work only if the MicroSD is inserted and Detected.
 
