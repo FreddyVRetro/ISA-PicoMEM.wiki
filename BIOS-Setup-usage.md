@@ -20,13 +20,13 @@ The only way to extend the Memory with a 1Mb capable board is one of these 3 Met
 - Add UMA/UMB [(Upper Memory Area)](https://en.wikipedia.org/wiki/Upper_memory_area) on free zone in Segment A to E.
 - Add EMS [(Expanded Memory)](https://en.wikipedia.org/wiki/Expanded_memory): This is a type of Memory using 16Kb windows that can be mapped anywhere in a larger Memory. EMS Use the Segment D or E.
 
-How does it work ?
+### How does it work ?
 
 The PicoMEM can use the 128Kb of the Pi Pico internal RAM or an external Memory Chip (PSRAM) connected via an [SPI Link](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface).
 The Pico RAM is fast enaugh to have the RAM Emulated with No Wait State on the ISA Bus.
 To Have the PSRAM (8Mb) working, Wait Stated are added to the Memory Read/Write, then, RAM emulation using the PSRAM is slower.
 
-How can I extend the PC Memory?
+### How can I extend the PC Memory?
 
 - Add EMS: You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_). 
 
