@@ -16,7 +16,7 @@ The PC Memory is divided in Segment (Block of 64Kb of Memory), and the PicoMEM c
 As the PicoMEM is a 8Bit ISA Card, it can see only 1Mb of Memory, then 16 Segment in total (0 to F)
 
 The only way to extend the Memory with a 1Mb capable board is one of these 3 Method:
-- Extend the Conventionnal Memory (the 640Kb zone from Segment 0 to 9)
+- Extend the Conventionnal Memory (The 640Kb zone from Segment 0 to 9)
 - Add Memory as UMA (Upper Memory Area) on free zone in Segment A to E)
 - Add EMS Memory : This is a type of Memory using 16Kb windows that can be mapped anywhere in a larger Memory. EMS Use the Segment D or E.
 
