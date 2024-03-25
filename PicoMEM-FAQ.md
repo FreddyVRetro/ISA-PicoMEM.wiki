@@ -1,0 +1,54 @@
+# FAQ
+
+## The PicoMEM BIOS Does not Start (With LED ON)
+
+During the Startup, the PicoMEM BIOS page should be visible.
+
+If it is not the case:
+- Check if your machine is not in the not supported machine list on the Git Home page.
+- There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.
+If the Board does not start with one image, you can try the other image.
+- The PicoMEM May not be compatible with your machine. 
+If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
+
+## NE2000 : How to configure the Wifi SSID/Password ?
+
+You need to create a wifi.txt file with 2 lines : The First one is the Wifi name/SSID and the second is the password.
+
+## NE2000 : What Port/IRQ to select ?
+
+IRQ: The PicoMEM has its own Hardware IRQ that is auto detected. If you use the same IRQ for the NE2000 as the Hardware IRQ, Only the N2000 will work
+
+Anyway, if you want a better compatibility (For 486 or more), you can use the same interrupt for both.
+
+Port: You can select any of the port listed in the Advanced Menu depending on the Port usage of the PC (No Conflict)
+
+Recommended : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h
+
+## NE2000 : How to use the network ?
+
+You can use the Packet driver from the firmware folder in this repository (pe2000)
+
+## EMS: Why the PicoMEM does not let me enable EMS ?
+
+To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.
+
+## BIOS Error : "Port not Detected"
+
+The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)
+
+There is actually no way to change the PicoMEM Base Port. If you are in this case, you should reach FreddyV for support/Help.
+
+## Why the boot on real Floppy Does not work ?
+
+Currently, the PicoMEM emulated MEMORY Does nto support DMA: If you want to Boot on a Floppy, you have to disable all the Memory emulation.
+
+This is the same with HDD using DMA, like XTA Drives.
+
+## BIOS Error : "BIOS Memory Error"
+
+The PicoMEM BIOS did fail its RAM Test.
+
+You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.
+
+You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.
