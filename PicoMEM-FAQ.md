@@ -1,5 +1,3 @@
-# FAQ
-
 ## The PicoMEM BIOS Does not Start (With LED ON)
 
 During the Startup, the PicoMEM BIOS page should be visible.
