@@ -9,13 +9,28 @@ If the Board does not start with one image, you can try the other image.
 - The PicoMEM May not be compatible with your machine. 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
+## USB Mouse : How to use it and compatibility ?
+
+To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.
+
+You must use the PMMOUSE Driver to initialize the USB Mouse.
+
+Mouse may not work under Windows 3 and above, as it use 16Bit Interrupt code.
+Development of driver is needed for 386+ OS.
+
+## USB Mouse : Why there is no port and IRQ Settings ?
+
+The PicoMEM use its HArdware interrupt for the Mouse support and this IRQ is Auto Detected.
+
+There is no I/O Port for the mouse as the data is transfered via emulated Memory.
+
 ## NE2000 : How to configure the Wifi SSID/Password ?
 
 You need to create a wifi.txt file with 2 lines : The First one is the Wifi name/SSID and the second is the password.
 
 ## NE2000 : What Port/IRQ to select ?
 
-IRQ: The PicoMEM has its own Hardware IRQ that is auto detected. If you use the same IRQ for the NE2000 as the Hardware IRQ, Only the N2000 will work
+IRQ: The PicoMEM has its own Hardware IRQ that is auto detected. If you use the same IRQ for the NE2000 as the Hardware IRQ, Only the N2000 will work.
 
 Anyway, if you want a better compatibility (For 486 or more), you can use the same interrupt for both.
 
