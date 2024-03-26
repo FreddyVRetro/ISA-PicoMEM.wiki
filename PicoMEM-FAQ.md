@@ -20,9 +20,17 @@ Development of driver is needed for 386+ OS.
 
 ## USB Mouse : Why there is no port and IRQ Settings ?
 
-The PicoMEM use its HArdware interrupt for the Mouse support and this IRQ is Auto Detected.
+The PicoMEM use its Hardware interrupt for the Mouse support and this IRQ is Auto Detected.
 
 There is no I/O Port for the mouse as the data is transfered via emulated Memory.
+
+## USB Mouse : Troubleshoot a not working Mouse.
+
+To Work, the PicoMEM interrupt need to be enabled : Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly .
+A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power. (5V)
+
+If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.
+
 
 ## NE2000 : How to configure the Wifi SSID/Password ?
 
