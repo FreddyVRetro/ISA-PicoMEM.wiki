@@ -42,7 +42,7 @@ IRQ: The PicoMEM has its own Hardware IRQ that is auto detected. If you use the 
 
 Anyway, if you want a better compatibility (For 486 or more), you can use the same interrupt for both.
 
-Port: You can select any of the port listed in the Advanced Menu depending on the Port usage of the PC (No Conflict)
+Port: You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
 
 Recommended : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h
 
