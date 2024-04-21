@@ -31,6 +31,15 @@ A Jumper need to be placed on the Power Header on the bottom right of the PicoME
 
 If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.
 
+## USB Joystick : How to use ?
+
+To have USB Joystick working, USB Host mode and USB Joystick need to be enabled in the Advanced BIOS Menu.
+
+Supported Joystick are the XBOX compatible (XBOX 360, XBOX One) and PS4 Compatibles.
+
+Support Only one joystick for the moment, no driver needed.
+
+Will not work if a PC Joystick controller is already present (On Board or Sound Card)
 
 ## NE2000 : How to configure the Wifi SSID/Password ?
 
