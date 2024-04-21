@@ -60,7 +60,11 @@ The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS T
 
 There is actually no way to change the PicoMEM Base Port. If you are in this case, you should reach FreddyV for support/Help.
 
-## Why the boot on real Floppy Does not work ?
+## Floppy : Can I change a Floppy after DOS Boot ?
+
+Yes, select an other image (A: Only) Press Left Ctrl + Shift +F2
+
+## Floppy : Why the boot on real Floppy Does not work ?
 
 Currently, the PicoMEM emulated MEMORY Does nto support DMA: If you want to Boot on a Floppy, you have to disable all the Memory emulation.
 
