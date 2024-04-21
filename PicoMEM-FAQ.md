@@ -54,12 +54,6 @@ You can use the Packet driver from the firmware folder in this repository (pe200
 
 To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.
 
-## BIOS Error : "Port not Detected"
-
-The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)
-
-There is actually no way to change the PicoMEM Base Port. If you are in this case, you should reach FreddyV for support/Help.
-
 ## Floppy : Can I change a Floppy after DOS Boot ?
 
 Yes, select an other image (A: Only) Press Left Ctrl + Shift +F2
@@ -77,3 +71,9 @@ The PicoMEM BIOS did fail its RAM Test.
 You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.
 
 You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.
+
+## BIOS Error : "Port not Detected"
+
+The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)
+
+There is actually no way to change the PicoMEM Base Port. If you are in this case, you should reach FreddyV for support/Help.
