@@ -4,43 +4,38 @@ During the Startup, the PicoMEM BIOS page should be visible.
 
 If it is not the case:
 - Check if your machine is not in the not supported machine list on the Git Home page.
-- There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.  
-  C8 meand the BIOS BAse address is at B80000h (Hexa), D0 for D00000h. 
-If the Board does not start with one image, you can try the other image.
-See this Wifi page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
+- There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.<br />
+  C8 meand the BIOS BAse address is at B80000h (Hexa), D0 for D00000h.<br />
+  If the Board does not start with one image, you can try the other image.<br />
+   See this Wifi page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
 - The PicoMEM May not be compatible with your machine. 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
 ## USB Mouse : How to use it and compatibility ?
 
-To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.
-
-You must use the PMMOUSE Driver to initialize the USB Mouse.
-
+To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.<br />
+You must use the PMMOUSE Driver to initialize the USB Mouse.<br />
 Mouse may not work under Windows 3 and above, as it use 16Bit Interrupt code.
 Development of driver is needed for 386+ OS.
 
 ## USB Mouse : Why there is no port and IRQ Settings ?
 
-The PicoMEM use its Hardware interrupt for the Mouse support and this IRQ is Auto Detected.
-
-There is no I/O Port for the mouse as the data is transfered via emulated Memory.
+The PicoMEM use its Hardware interrupt for the Mouse support and this IRQ is Auto Detected.<br />
+There is no I/O Port for the mouse as the data is transfered via emulated Memory.<br />
 
 ## USB Mouse : Troubleshoot a not working Mouse.
 
-To Work, the PicoMEM interrupt need to be enabled : Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly .
+To Work, the PicoMEM interrupt need to be enabled : Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly.<br />
 A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power. (5V)
 
 If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.
 
 ## USB Joystick : How to use ?
 
-To have USB Joystick working, USB Host mode and USB Joystick need to be enabled in the Advanced BIOS Menu.
+To have USB Joystick working, USB Host mode and USB Joystick need to be enabled in the Advanced BIOS Menu.<br />
 
-Supported Joystick are the XBOX compatible (XBOX 360, XBOX One) and PS4 Compatibles.
-
-Support Only one joystick for the moment, no driver needed.
-
+Supported Joystick are the XBOX compatible (XBOX 360, XBOX One) and PS4 Compatibles.<br />
+Support Only one joystick for the moment, no driver needed.<br />
 Will not work if a PC Joystick controller is already present (On Board or Sound Card)
 
 ## NE2000 : How to configure the Wifi SSID/Password ?
