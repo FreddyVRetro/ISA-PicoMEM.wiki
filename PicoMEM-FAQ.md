@@ -5,7 +5,9 @@ During the Startup, the PicoMEM BIOS page should be visible.
 If it is not the case:
 - Check if your machine is not in the not supported machine list on the Git Home page.
 - There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.
+  C8 meand the BIOS BAse address is at B80000h (Hexa), D0 for D00000h. 
 If the Board does not start with one image, you can try the other image.
+See this Wifi page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
 - The PicoMEM May not be compatible with your machine. 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
