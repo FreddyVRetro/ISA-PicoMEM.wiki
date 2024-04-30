@@ -7,7 +7,7 @@ If it is not the case:
 - There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.<br />
   C8 meand the BIOS BAse address is at B80000h (Hexa), D0 for D00000h.<br />
   If the Board does not start with one image, you can try the other image.<br />
-   See this Wifi page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
+   See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
 - The PicoMEM May not be compatible with your machine. 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
