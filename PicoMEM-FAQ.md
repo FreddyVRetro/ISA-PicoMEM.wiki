@@ -27,8 +27,9 @@ There is no I/O Port for the mouse as the data is transfered via emulated Memory
 
 To Work, the PicoMEM interrupt need to be enabled : <br />
    Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly.<br /><br />
-A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power. (5V)<br />
-If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.
+A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power.<br />
+If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.<br />
+The USB Host and USB Mouse need to be enabled in the Advanced BIOS Menu.<br />
 
 ## USB Joystick : How to use ?
 
