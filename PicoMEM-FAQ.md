@@ -8,7 +8,7 @@ If it is not the case:
   C8 means the BIOS Base address is at C8000h (Hexa), D0 for D0000h.<br />
   If the Board does not start with one image, you can try the other image.<br />
    See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
-- The PicoMEM May not be compatible with your machine. 
+- The PicoMEM May not be compatible with your machine.<br /> 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
 ## USB Mouse : How to use it and compatibility ?
