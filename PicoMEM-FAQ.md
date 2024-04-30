@@ -14,6 +14,7 @@ If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible 
 ## USB Mouse : How to use it and compatibility ?
 
 To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.<br />
+Then USB Host and USB Mouse need to be enabled in the Advanced BIOS Menu.<br />
 You must use the PMMOUSE Driver to initialize the USB Mouse.<br />
 Mouse may not work under Windows 3 and above, as it use 16Bit Interrupt code.
 Development of driver is needed for 386+ OS.
