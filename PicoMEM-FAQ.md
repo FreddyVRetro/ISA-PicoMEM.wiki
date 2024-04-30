@@ -25,9 +25,9 @@ There is no I/O Port for the mouse as the data is transfered via emulated Memory
 
 ## USB Mouse : Troubleshoot a not working Mouse.
 
-To Work, the PicoMEM interrupt need to be enabled : Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly.<br />
-A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power. (5V)
-
+To Work, the PicoMEM interrupt need to be enabled : <br />
+   Place a jumper on one of the IRQ Headers and check that the BIOS detect it correctly.<br /><br />
+A Jumper need to be placed on the Power Header on the bottom right of the PicoMEM so that the Mouse can receive power. (5V)<br />
 If the ne2000 use the same IRQ as the PicoMEM, the mouse will not work.
 
 ## USB Joystick : How to use ?
@@ -44,11 +44,11 @@ You need to create a wifi.txt file with 2 lines : The First one is the Wifi name
 
 ## NE2000 : What Port/IRQ to select ?
 
-IRQ: The PicoMEM has its own Hardware IRQ that is auto detected. If you use the same IRQ for the NE2000 as the Hardware IRQ, Only the N2000 will work.
+**IRQ:** The PicoMEM has its own Hardware IRQ that is auto detected.<br />
+If you use the same IRQ for the NE2000 as the Hardware IRQ, Only the N2000 will work.<br />
+Anyway, if you want a better compatibility (For 486 or more), you can use the same interrupt for both.<br /><br />
 
-Anyway, if you want a better compatibility (For 486 or more), you can use the same interrupt for both.
-
-Port: You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
+**Port:** You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
 
 Recommended : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h
 
@@ -66,20 +66,18 @@ Yes, select an other image (A: Only) Press Left Ctrl + Shift +F2
 
 ## Floppy : Why the boot on real Floppy Does not work ?
 
-Currently, the PicoMEM emulated MEMORY Does nto support DMA: If you want to Boot on a Floppy, you have to disable all the Memory emulation.
-
+Currently, the PicoMEM emulated MEMORY Does nto support DMA: If you want to Boot on a Floppy, you have to disable all the Memory emulation.<br />
 This is the same with HDD using DMA, like XTA Drives.
 
 ## BIOS Error : "BIOS Memory Error"
 
 The PicoMEM BIOS did fail its RAM Test.
 
-You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.
-
+You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.<br />
 You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.
 
 ## BIOS Error : "Port not Detected"
 
-The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)
-
-There is actually no way to change the PicoMEM Base Port. If you are in this case, you should reach FreddyV for support/Help.
+The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
+There is actually no way to change the PicoMEM Base Port. <br />
+If you are in this case, you should reach FreddyV for support/Help.
