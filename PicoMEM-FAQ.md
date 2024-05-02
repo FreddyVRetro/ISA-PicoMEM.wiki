@@ -84,8 +84,9 @@ Yes, select an other image (A: Only) Press Left Ctrl + Shift +F2
 
 ## Floppy : Why the boot on real Floppy Does not work ?
 
-Currently, the PicoMEM emulated MEMORY Does nto support DMA: If you want to Boot on a Floppy, you have to disable all the Memory emulation.<br />
-This is the same with HDD using DMA, like XTA Drives.
+Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot on a Floppy, you may have to disable all the Memory emulation.<br />
+The crash may occur only on DOS 6.0 as it use the higher memory space as disk buffer.<br />
+This is the same with HDD using DMA, like XTA Drives.<br />
 
 ## BIOS Error : "BIOS Memory Error"
 
