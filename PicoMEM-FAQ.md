@@ -52,11 +52,27 @@ Anyway, if you want a better compatibility (For 486 or more), you can use the sa
 
 **Port:** You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
 
-Recommended : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h
+**Recommended** : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h<br />
+**WARNING** : If you use an XTIDE or for some HDD, the Port 300h may be already used !
 
 ## NE2000 : How to use the network ?
 
 You can use the Packet driver from the firmware folder in this repository (pe2000)
+
+## NE2000 : Does not work.
+
+**Check the IRQ / Port configuration : **<br />
+If the Board Address displayed during initialisation is 03:03:03:03:03 .... There is a conflict with the XTIDE (Default port 300h)<br />
+If another not usual is displayed (always the same value), there is a port conflict with another board.<br />
+Verify that there is an interrupt detected by the PicoMEM (Should by 3,5 or 7, not 0)<br /><br />
+
+**Check your Wifi**
+The PicoMEM can't detect if the Wifi is really connected for the moment.<br />
+Please verify that the SSID/Password is correctly set in the wifi.txt file<br />
+
+** PC Network configuration **
+The PC needs an IP Address. if you use mTCP, regularly refresh the IP with the DHCP command.<br />
+More globally, check mTCP Web site for more troubleshooting.<br />
 
 ## EMS: Why the PicoMEM does not let me enable EMS ?
 
