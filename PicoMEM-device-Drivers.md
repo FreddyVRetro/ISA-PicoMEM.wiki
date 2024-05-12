@@ -7,7 +7,7 @@ There is no need to enter any port and IRQ, everything is detected automatically
 
 PMEMM is the EMS Driver, a modified LTEMM Driver supporting the EMS Ports detection and test, plus 4Mb of EMS.
 
-#PM2000
+# PM2000
 
 As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne2000 With parameters auto detection (IRQ and Port)
 
