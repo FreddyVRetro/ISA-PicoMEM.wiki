@@ -53,7 +53,7 @@ Anyway, if you want a better compatibility (For 486 or more), you can use the sa
 **Port:** You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
 
 **Recommended** : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h<br />
-**WARNING** : If you use an XTIDE or for some HDD, the Port 300h may be already used !
+**WARNING** : If your PC has an XTIDE or a RTC Chip, the Port 300h may be already used !
 
 ## NE2000 : How to use the network ?
 
