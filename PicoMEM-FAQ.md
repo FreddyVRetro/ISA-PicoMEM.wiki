@@ -88,6 +88,23 @@ Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot
 The crash may occur only on DOS 6.0 as it use the higher memory space as disk buffer.<br />
 This is the same with HDD using DMA, like XTA Drives.<br />
 
+## HDD image : File Copy/DOS commands are slow.
+
+It is highly recommended to use reasonable disk size, below 500Mb. 200Mb is an ideal disk image, as it will be recognized and usable by DOS 6 and DOS 3.31
+The advantage of the PicoMEM is that you can mount multiple small dize disk rather than a single Big disk.
+Then, you can create different images for different usages.
+
+When a disk image is big (more than 500Mb) MS DOS need to read the FAT table to find for files and data AND the PicoMEM also need to read the SD card file system to find the requested sector.
+This result in multiple sectors read that may be done in double by the picoMEM, just to find one sector on the disk.
+This affect the single sector read performances, even if the transfer speed is still fast.
+
+A way to improve it:
+- Defragment the disk image.
+- Add BUFFERS in DOS for a small disk cache. (Add BUFFERS=10 in CONFIG.SYS)
+- use multiple smaller disk images.
+
+An update in the picoMEM to add FAT cache is planned for the future.
+
 ## BIOS Error : "BIOS Memory Error"
 
 The PicoMEM BIOS did fail its RAM Test.
