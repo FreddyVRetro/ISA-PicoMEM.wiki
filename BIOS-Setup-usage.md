@@ -28,18 +28,16 @@ To Have the PSRAM (8Mb) working, Wait States are added to the Memory Read/Write,
 
 ### How can I extend the PC Memory?
 
-- Add EMS: You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_). 
+- **Add EMS:** You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_). 
 
 EMS can be used only if the Segment D or E are available.
 The PicoMEM emulate the LOTech EMS Board, then, to use EMS, you will have to install the LTEMM or PMEMM Driver.
 
-- Add Conventionnal / UMA : This is done with the _**PM RAM Extention**_ and _**PSRAM Extention**_ Options. 
+- **Add Conventionnal / UMA:** This is done with the _**PM RAM Extension**_ and _**PSRAM Extension**_ Options.<br />
+You can select if you want to extend only with fast memory or extend all the PC RAM.<br />
 
-You can select if you want to extend only with fast memory or extend all the PC RAM.
-
-- _**Exclude Video Segment**_ : EGA and VGA Memory (In Segment A) may not be detected by the PicoMEM. to avoid Conflict, you MUST Have this option On if you don't use a MDA or CGA Video card.
-
-- _**Maximize Conv Memory**_ : This Option ask the PicoMEM to extend the Conventionnal Memory Above the 640Kb. You can then have 736Kb of RAM with a CGA Video or 706Kb with an MDA.
+- _**Exclude Video Segment**_ : EGA and VGA Memory (In Segment A) may not be detected by the PicoMEM. to avoid Conflict, you MUST Have this option On if you don't use a MDA or CGA Video card.<br />
+- _**Maximize Conv Memory**_ : This Option ask the PicoMEM to extend the Conventionnal Memory Above the 640Kb. You can then have 736Kb of RAM with a CGA Video or 706Kb with an MDA.<br />
 
 If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Breaking the DOS 640k barrier" ](https://www.youtube.com/watch?v=Xcc_D7q9bQs&t=208s) Video.
 
@@ -53,8 +51,16 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 ! Can Work only if the MicroSD is inserted and Detected.
 
-The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.
+The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information (Like Sector, Head, Track)
+
+ - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
+ - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
+It is recommended to keep it On, except if other Disk ROM is present in the machine (Like XTIDE)
+ - _**BOOT HDD Order :**_ Option not implemented.
+ - _**New Disk image :**_ You can create a new HDD image with this menu, it will ask you for the file name and its size in Mb.<br />
+The PicoMEM will clean the first Mb of the image and add a default MBR sector.
+
 
 ## Advanced Menu (Wifi/Diverse)
 
