@@ -1,25 +1,25 @@
 # How to use the PicoMEM with existing HDD ?
 
-**With a Legacy HDD (XTA, Filecard, IDE)**
-When an existing Legacy HDD is present, it will be put as HDD0.
-If you want to add a PicoMEM disk image, place it as HDD1.
-The PicoMEM Will boot only on the HDD0. 
-Then, if the computer disk is not bootable, it is not possible to Boot the machine on a disk.
+### With a Legacy HDD (XTA, Filecard, IDE)<br />
+When an existing Legacy HDD is present, it will be put as HDD0.<br />
+If you want to add a PicoMEM disk image, place it as HDD1.<br />
+The PicoMEM Will boot only on the HDD0. <br />
+Then, if the computer disk is not bootable, it is not possible to Boot the machine on a disk.<br />
 
-**With an XTIDE**
-You need to place the XTIDE BIOS (ROM Address) Before the PicoMEM BIOS.
-Then, it is recommended to place the XTIDE in C800, then the PicoMEM in D000.
-You can configure any disk you want (3 max) and the XTIDE will place its Disk after the PicoMEM ones.
-You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.
-Then, it is not possible to have a PicoMEM Image and Boot on an XTIDE Disk.
+### With an XTIDE<br />
+You need to place the XTIDE BIOS (ROM Address) Before the PicoMEM BIOS.<br />
+Then, it is recommended to place the XTIDE in C800, then the PicoMEM in D000.<br />
+You can configure any disk you want (3 max) and the XTIDE will place its Disk after the PicoMEM ones.<br />
+You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
+Then, it is not possible to have a PicoMEM Image and Boot on an XTIDE Disk.<br />
 
 # How to use the PicoMEM with the Book8088 ?
 
-To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTIDE BIOS
-To do this, a special configuration was designed : 
+To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTIDE BIOS<br />
+To do this, a special configuration was designed :<br /> 
 Add PREBOOT in the config.txt file in the uSD home directory. (Not implemented in April 24 Firmware)
 
-For a Boof 8088 with VGA :
+For a Boof 8088 with VGA :<br />
 It is recommended to add BIOS C800 to place the PicoMEM BIOS at the begining of the extension ROM Address Space.
 
 EMS : Select the port 388, default port (368) will not work.
