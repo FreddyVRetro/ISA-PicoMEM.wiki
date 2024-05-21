@@ -41,7 +41,7 @@ You can select if you want to extend only with fast memory or extend all the PC 
 
 If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Breaking the DOS 640k barrier" ](https://www.youtube.com/watch?v=Xcc_D7q9bQs&t=208s) Video.
 
-- _**ROM0 and ROM1 Image**_ are menu that will allow to use files as an [Option ROM](https://en.wikipedia.org/wiki/Option_ROM). **NOT IMPLEMENTED**
+- _**ROM0 and ROM1 Image**_ are menu that will allow to use files as an [Option ROM](https://en.wikipedia.org/wiki/Option_ROM). **NOT IMPLEMENTED**<br />
   They are present to remind me that I have to do it :)
 
 
