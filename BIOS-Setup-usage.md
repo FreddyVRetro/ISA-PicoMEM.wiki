@@ -43,7 +43,8 @@ You can select if you want to extend only with fast memory or extend all the PC 
 
 If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Breaking the DOS 640k barrier" ](https://www.youtube.com/watch?v=Xcc_D7q9bQs&t=208s) Video.
 
-- _**ROM0 and ROM1 Image**_ are menu that will allow to use files as an [Option ROM](https://en.wikipedia.org/wiki/Option_ROM). They are present to remind me that I have to do it :)
+- _**ROM0 and ROM1 Image**_ are menu that will allow to use files as an [Option ROM](https://en.wikipedia.org/wiki/Option_ROM). **NOT IMPLEMENTED**
+  They are present to remind me that I have to do it :)
 
 
 ## Disk Menu (HDD/Floppy images)
@@ -51,6 +52,9 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 
 ! Can Work only if the MicroSD is inserted and Detected.
+
+The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.
+.IMG files are disk binary images, without aditionnal information (Like Sector, Head, Track)
 
 ## Advanced Menu (Wifi/Diverse)
 
