@@ -13,6 +13,10 @@ You can configure any disk you want (3 max) and the XTIDE will place its Disk af
 You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
 Then, it is not possible to have a PicoMEM Image and Boot on an XTIDE Disk.<br />
 
+### Other important point : 
+
+XT Hard drive often use the DMA. It is then not possible to use the PicoMEM with these disk and emulated RAM in this case.
+
 # How to use the PicoMEM with the Book8088 ?
 
 To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTIDE BIOS<br />
