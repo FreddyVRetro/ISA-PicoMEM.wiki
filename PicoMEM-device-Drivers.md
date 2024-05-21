@@ -13,6 +13,11 @@ DEVICE=PMEMM.EXE /n<br />
 /n means no RAM Test.<br />
 The Driver is able to detect the PicoMEM, the EMS Port and Address. Then, /p and /i parameters are not needed.<br />
 
+#USE!UMBS : UMB RAM Driver
+
+IF you want to experiment with UMB, to extend the RAM above the 640Kb, you can go through this Vogons forum subject:<br />
+https://forum.vcfed.org/index.php?threads/loading-dos-high-on-a-xt.32320/
+
 # PM2000 : Network Packet Driver
 
 As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne2000 With parameters auto detection (IRQ and Port)
