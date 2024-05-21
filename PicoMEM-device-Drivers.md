@@ -5,14 +5,13 @@ There is no need to enter any port and IRQ, everything is detected automatically
 
 # PMEMM : EMS Driver
 
-PMEMM is the EMS Driver, a modified LTEMM Driver supporting the EMS Ports detection and test, plus 4Mb of EMS.
+PMEMM is the EMS Driver, a modified LTEMM Driver supporting the EMS Ports detection and test, plus 4Mb of EMS.<br />
 
-You need to add it in CONFIG.SYS, like this :
+You need to add it in CONFIG.SYS, like this :<br />
+DEVICE=PMEMM.EXE /n<br />
 
-DEVICE=PMEMM.EXE /n
-
-/n means no RAM Test.
-The Driver is able to detect the PicoMEM, the EMS Port and Address. Then, /p and /i parameters are not needed.
+/n means no RAM Test.<br />
+The Driver is able to detect the PicoMEM, the EMS Port and Address. Then, /p and /i parameters are not needed.<br />
 
 # PM2000 : Network Packet Driver
 
