@@ -66,15 +66,14 @@ The PicoMEM will clean the first Mb of the image and add a default MBR sector.
 
 ## Other Infos
 
-The PicoMEM BIOS Still contains some menu/Item not Active :
+The PicoMEM BIOS Still contains some menu/Item not Active :<br />
 
+Memory:<br />
+- ROM Files not implemented yet.
 
-Memory:
-- ROM File not implemented yet.
+Disk:<br />
+- Boot HDD Number not implemented Yet.
 
-Disk:
-- Boot HDD Number not implemented Yet
-
-Advanced:
+Advanced:<br />
 - SD Speed and PSRAM Speed are not active, they will allow to adjust the respective devices clock frequency to adapt to different components.
 
