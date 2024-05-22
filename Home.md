@@ -1,3 +1,3 @@
-# Welcome to the ISA-PicoMEM wiki!
+# ISA PicoMEM wiki !
 
-This Wiki will contains any kind of PicoMEM Information.
+This Wiki contains any kind of PicoMEM Information.
