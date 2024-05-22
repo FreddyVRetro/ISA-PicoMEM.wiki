@@ -52,7 +52,10 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 ! Can Work only if the MicroSD is inserted and Detected.
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
-.IMG files are disk binary images, without aditionnal information (Like Sector, Head, Track)
+
+.IMG files are disk binary images, without aditionnal information (Like Sector, Head, Track)<br />
+The PicoMEM will set the correct floppy geometry based on the files size.<br />
+Hard Disk Geometry will be set as **H:16, S:63, C:x** Then, **Image of disk with different Sector or Head count will not work !**<br />
 
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
