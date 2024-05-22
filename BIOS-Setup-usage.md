@@ -48,7 +48,6 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 ## Disk Menu (HDD/Floppy images)
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=50% width=50% ></a>
 
-
 ! Can Work only if the MicroSD is inserted and Detected.
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
@@ -58,6 +57,8 @@ The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 The PicoMEM will set the correct floppy geometry based on the files size.<br />
 Hard Disk Geometry will be set as **H:16, S:63, C:x** Then, **Image of disk with different Sector or Head count will not work !**<br />
 Images with the same number of Sector per Cylinder may be able to Boot but will not work.<br />
+
+Warning : The files name (excluding .img) **must not be longer that 13 Character**.
 
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
