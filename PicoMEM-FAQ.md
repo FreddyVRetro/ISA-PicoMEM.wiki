@@ -88,6 +88,13 @@ Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot
 The crash may occur only on DOS 6.0 as it use the higher memory space as disk buffer.<br />
 This is the same with HDD using DMA, like XTA Drives.<br />
 
+## HDD image : Can I use a Compact Flash dump or 86BOX Image ?
+
+The PicoMEM is working like DOSBOX for the Disk Geometry : It assume that the number of Sectors and Heads are fixed.<br />
+
+The Disk Geometry in the PicoMEM is then always H:16 S:63 C:x  with X depending on the image size.<br />
+Most of the relatively large (256Mg or more) has the same S and C values, then, it should work.<br />
+
 ## HDD image : File Copy/DOS commands are slow.
 
 It is highly recommended to use reasonable disk size, below 500Mb. 200Mb is an ideal disk image, as it will be recognized and usable by DOS 6 and DOS 3.31
