@@ -10,10 +10,10 @@ Then, if the computer disk is not bootable, it is not possible to Boot the machi
 
 ### With an XTIDE<br />
 You need to place the XTIDE BIOS (ROM Address) Before the PicoMEM BIOS.<br />
-Then, it is recommended to place the XTIDE in C800, then the PicoMEM in D000.<br />
-You can configure any disk you want (3 max) and the XTIDE will place its Disk after the PicoMEM ones.<br />
+Then, it is recommended to place the XTIDE at C800 and the PicoMEM at D000.<br />
+You can only Boot on the PicoMEM Disk as the XTIDE will place its Disk after the PicoMEM ones.<br />
+**Note :** It may crash if you use more than 1 emulated disk<br />
 You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
-Then, it is not possible to have a PicoMEM Image and Boot on an XTIDE Disk.<br />
 
 ### Other important point : 
 
