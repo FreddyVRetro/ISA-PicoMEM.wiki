@@ -30,3 +30,7 @@ It is recommended to add BIOS C800 to place the PicoMEM BIOS at the begining of 
 
 **For a Book8088 with VGA :<br />**
 Enable the option "Exclude Video RAM* in the RAM emulation menu.
+
+**Note for the 8MHz Mode:**
+It is not stable in Battery mode only, you must plug an external power.<br />
+As the ISA timings are not standard in this mode, it is not guaranteed to work on all the Book8088.
