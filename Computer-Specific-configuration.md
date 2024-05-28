@@ -25,6 +25,7 @@ To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTID
 To do this, a special configuration was designed :<br /> 
 Add PREBOOT in the config.txt file in the uSD home directory. (Not implemented in April 24 Firmware)<br />
 It is recommended to add BIOS C800 to place the PicoMEM BIOS at the begining of the extension ROM Address Space.<br />
+**A Book8088 config.txt example file is placed in the GitHub firmware directory**
 
 **EMS :** Select the port 388, default port (368) will not work.
 
