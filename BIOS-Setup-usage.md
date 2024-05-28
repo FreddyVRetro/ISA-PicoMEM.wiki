@@ -4,7 +4,7 @@
 
 The Main Menu display the detected System (Before upgrade) RAM, and the Detected Hardware IRQ.
 
-* Fast Boot : Reduce the Wait time for the BIOS Setup and Boot when On
+* Fast Boot : Reduce the Wait time for the BIOS Setup and Boot when On.
 
 ## Memory Menu (RAM Expansion)
 
