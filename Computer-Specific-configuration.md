@@ -1,5 +1,7 @@
 # How to use the PicoMEM with existing HDD ?
 
+**!! Use the PicoMEM with an existing HDD was tested on few machines, this may not work yet.**
+
 ### With a Legacy HDD (XTA, Filecard, IDE)<br />
 When an existing Legacy HDD is present, it will be put as HDD0.<br />
 If you want to add a PicoMEM disk image, place it as HDD1.<br />
