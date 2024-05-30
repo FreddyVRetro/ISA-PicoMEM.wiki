@@ -52,14 +52,14 @@ Anyway, if you want a better compatibility (For 486 or more), you can use the sa
 
 **Port:** You can select any of the port listed in the advanced menu depending on the Port usage of the PC (No Conflict)
 
-**Recommended** : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and Port 300h<br />
-**WARNING** : If your PC has an XTIDE or a RTC Chip, the Port 300h may be already used !
-              XT Hard disk drive also often use the Port 320h.
+**Recommended** : Hardware IRQ (Jumper) 7, NE2000 IRQ 3 and port 300h are commonly used default values.<br />
+**WARNING** : If your PC has an XTIDE or a RTC Chip, the port 300h may be already used !
+              XT hard disk drive also often use the port 320h.
               The Gravis UltraSound and some RTC use the port 340h.
 
 ## NE2000 : How to use the network ?
 
-You can use the Packet driver from the firmware folder in this repository (pe2000)
+You can use the packet driver from the firmware folder in this repository (pe2000)
 
 ## NE2000 : Does not work.
 
