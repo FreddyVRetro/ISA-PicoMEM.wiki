@@ -127,7 +127,7 @@ The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS T
 There is actually no way to change the PicoMEM Base Port. <br />
 If you are in this case, you should reach FreddyV for support/Help.
 
-## BIOS Does not start : I see Initialisation .... Done, but no setup menu option.
+## BIOS Does not start : I see Initialisation .... Done, but no setup menu
 
 The PicoMEM initialisation is in 2 Phases :<br />
 First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
