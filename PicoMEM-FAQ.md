@@ -126,3 +126,15 @@ You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC
 The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
 There is actually no way to change the PicoMEM Base Port. <br />
 If you are in this case, you should reach FreddyV for support/Help.
+
+## BIOS Does not start : I see Initialisation .... Done, but no setup menu option.
+
+The PicoMEM initialisation is in 2 Phases :<br />
+First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
+During the init, the PicoMEM BIOS redirect the Boot Strap interrupt to start the Setup.<br />
+
+If it does not start, it means that another board redirect the Boot Strap interrupt After the PicoMEM BIOS. (XTIDE, Disk ROM...)<br />
+
+To avoid this, the PicoMEM ROM should be placed after it. (in the config.txt file)<br />
+We can also force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
