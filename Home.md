@@ -22,9 +22,9 @@ If something does not work (The PC does not boot) it is recommended to disable a
 **Even with everything disabled, the PicoMEM use:**<br />
 The IO Port 2A0-2A3 (That can be used by RTC, sound card)<br />
 One Hardware Interrupt configured via a "Jumper" on the board.<br />
-32KB of Memory Space, at address D0000h by default.<br />
+24KB of Memory Space, at address D0000h by default. (Then, from D000 to D600)<br />
 
-List of commonly used IO Port can be found here:<br />
+**List of commonly used IO Port can be found here:**<br />
 https://www.stanislavs.org/helppc/ports.html<br />
 https://wiki.osdev.org/I/O_Ports<br />
 https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/techspec/PORTS.LST)<br />
