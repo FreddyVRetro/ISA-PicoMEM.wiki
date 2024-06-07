@@ -132,6 +132,7 @@ A way to improve it:
 - Defragment the disk image.
 - Add BUFFERS in DOS for a small disk cache. (Add BUFFERS=10 in CONFIG.SYS)
 - use multiple smaller disk images.
+- use an A1 or better A2 application speed class MicroSD card.
 
 An update in the picoMEM to add FAT cache is planned for the future.
 
