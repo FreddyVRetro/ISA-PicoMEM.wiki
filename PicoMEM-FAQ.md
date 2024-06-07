@@ -7,9 +7,30 @@ If it is not the case:
 - There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.<br />
   C8 means the BIOS Base address is at C8000h (Hexa), D0 for D0000h.<br />
   If the Board does not start with one image, you can try the other image.<br />
-   See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))
+   See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))<br />
+  **NEW :** You can now configure the base adddress directly in a config file (config.txt) More infos there :<br />
+   https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images
 - The PicoMEM May not be compatible with your machine.<br /> 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
+
+## BIOS Does not start : I see Initialisation .... Done, but no setup menu
+
+The PicoMEM initialisation is in 2 Phases :<br />
+First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
+During the init, the PicoMEM BIOS redirect the Boot Strap interrupt to start the Setup.<br />
+
+If it does not start, it means that another board redirect the Boot Strap interrupt After the PicoMEM BIOS. (XTIDE, Disk ROM...)<br />
+
+To avoid this, the PicoMEM ROM should be placed after it. (in the config.txt file)<br />
+We can also force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
+
+## BIOS Error : "Port not Detected"
+
+The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
+The PicoMEM needs the ports 2A0h to 2A3h to be available.<br />
+There is actually no way to change the PicoMEM Base Port. <br />
+If you are in this case, you should reach FreddyV for support/Help.
 
 ## USB Mouse : How to use it and compatibility ?
 
@@ -121,20 +142,3 @@ The PicoMEM BIOS did fail its RAM Test.
 You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.<br />
 You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.
 
-## BIOS Error : "Port not Detected"
-
-The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
-There is actually no way to change the PicoMEM Base Port. <br />
-If you are in this case, you should reach FreddyV for support/Help.
-
-## BIOS Does not start : I see Initialisation .... Done, but no setup menu
-
-The PicoMEM initialisation is in 2 Phases :<br />
-First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
-During the init, the PicoMEM BIOS redirect the Boot Strap interrupt to start the Setup.<br />
-
-If it does not start, it means that another board redirect the Boot Strap interrupt After the PicoMEM BIOS. (XTIDE, Disk ROM...)<br />
-
-To avoid this, the PicoMEM ROM should be placed after it. (in the config.txt file)<br />
-We can also force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
-https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
