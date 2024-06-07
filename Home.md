@@ -12,6 +12,7 @@ Then, you need to **initialize a MicroSD** (Ideal size 16Gb) with sub folders, i
 Instructions on how to configure a MicroSD can be found under the Github images folder:<br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
 
+Details about the configuration file (To configure BIOS the Base Address) is also in the above link.
 
 ## To Check first : I/O, Memory and Interrupt conflicts
 
@@ -28,4 +29,8 @@ The **IO Port 2A0-2A3** (That can be used by RTC, sound card)<br />
 https://www.stanislavs.org/helppc/ports.html<br />
 https://wiki.osdev.org/I/O_Ports<br />
 https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/techspec/PORTS.LST)<br />
+
+**List of Hardware Interrupts**<br />
+https://en.wikipedia.org/wiki/Interrupt_request
+
 
