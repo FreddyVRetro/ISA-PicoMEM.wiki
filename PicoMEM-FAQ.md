@@ -154,5 +154,6 @@ An update in the picoMEM to add FAT cache is planned for the future.
 The PicoMEM BIOS did fail its RAM Test.
 
 You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.<br />
-You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.
+Verify that there is no conflict in the ROM base address with something else. (Change the base address via the config.txt file)<br />
+You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.<br />
 
