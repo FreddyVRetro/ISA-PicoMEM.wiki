@@ -111,6 +111,19 @@ Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot
 The crash may occur only on DOS 6.0 as it use the higher memory space as disk buffer.<br />
 This is the same with HDD using DMA, like XTA Drives.<br />
 
+## HDD/Floppy boot fail : We see the message HDDx : Boot, then it crash
+
+This article is for Boot from image failure.<br />
+When the Boot text is displayed, it means that the image Boot sector was read correctly.<br />
+
+Then, the problem is most likely an image error, a conflict or a Memory issue on the machine.<br />
+- To check if the problem is the image, you can try to use the images available on this GitHub.<br />
+- You can try to put the PicoMEM BIOS at another base Address using another image file, or with the config.txt file.<br />
+- Does the PC Boot using an XTIDE and Floppy ? If Yes, you may have to test its memory with checkit for example.<br />
+- IF the machine is a laptop or an homebrew computer, try tu add the Power supply or to change it.<br />
+- You can also try diferent PicoMEM firmware version to check if it make any difference.<br />
+- Ultimately, the PicoMEM RAM emulation may have a problem, but as of now, it had the same timing as the ROM emulation and as the BIOS Did start, it means it is reliable.<br />
+  
 ## HDD image : Can I use a Compact Flash dump or 86BOX Image ?
 
 The PicoMEM is working like DOSBOX for the Disk Geometry : It assume that the number of Sectors and Heads are fixed.<br />
