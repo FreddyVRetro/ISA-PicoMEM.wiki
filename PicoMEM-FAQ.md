@@ -86,8 +86,9 @@ You can use the packet driver from the firmware folder in this repository (pe200
 
 **Check the IRQ / Port configuration :**<br />
 If the Board Address displayed during initialisation is 03:03:03:03:03 .... There is a conflict with the XTIDE (Default port 300h)<br />
-If another not usual is displayed (always the same value), there is a port conflict with another board. (Or an RTC)<br />
-Verify that there is an interrupt detected by the PicoMEM (Should by 3,5 or 7, not 0)<br /><br />
+If another not usual value is displayed (always the same value), there is a port conflict with another board. (Or an RTC)<br />
+Verify that there is an interrupt detected by the PicoMEM (Should by 3,5 or 7, not 0)<br />
+PicoMEM Interrupt number is visible at Boot time and in the BISO Setup first page.<br />
 
 **Check your Wifi**<br />
 The PicoMEM can't detect if the Wifi is really connected for the moment.<br />
