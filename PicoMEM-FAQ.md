@@ -150,6 +150,10 @@ A way to improve it:
 
 An update in the picoMEM to add FAT cache is planned for the future.
 
+## HDD : Got an error when trying to access E: with 3 images configured
+
+DOS < Revision 4 Does not support more than 2 Hard Drive.
+
 ## BIOS Error : "BIOS Memory Error"
 
 The PicoMEM BIOS did fail its RAM Test.
