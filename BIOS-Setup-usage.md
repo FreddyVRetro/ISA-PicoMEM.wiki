@@ -63,7 +63,7 @@ Warning : The files name (excluding .img) **must not be longer that 13 Character
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
 It is recommended to keep it On, except if other Disk ROM is present in the machine (Like XTIDE)
- - _**BOOT HDD Order :**_ Option not implemented.
+ - _**BOOT HDD Order :**_ Option no more displayed.
  - _**New Disk image :**_ You can create a new HDD image with this menu, it will ask you for the file name and its size in Mb.<br />
 The PicoMEM will clean the first Mb of the image and add a default MBR sector.
 
