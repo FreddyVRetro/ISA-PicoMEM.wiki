@@ -77,9 +77,6 @@ The PicoMEM BIOS Still contains some menu/Item not Active :<br />
 Memory:<br />
 - ROM Files not implemented yet.
 
-Disk:<br />
-- Boot HDD Number not implemented Yet.
-
 Advanced:<br />
 - SD Speed and PSRAM Speed are not active, they will allow to adjust the respective devices clock frequency to adapt to different components.
 
