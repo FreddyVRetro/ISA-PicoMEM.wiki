@@ -5,6 +5,8 @@
 ### With a Legacy HDD (XTA, Filecard, IDE):<br />
 When an existing Legacy HDD is present, it will be put as HDD0.<br />
 If you want to add a PicoMEM disk image, place it as HDD1.<br />
+
+**For Firmware <= 28 June :**<br />
 The PicoMEM Will boot only on the HDD0. <br />
 Then, if the computer disk is not bootable, it is not possible to Boot the machine on a disk.<br />
 
@@ -36,3 +38,10 @@ Enable the option "Exclude Video RAM* in the RAM emulation menu.
 - It is not stable in Battery mode only, you must plug an external power.<br />
 - EMS Does not work.<br />
 - As the ISA timings are not standard in this mode, it is not guaranteed to work on all the Book8088.
+
+# Commodore PC10 / PC20 ?
+
+The PicoMEM is tested successfully on my Commodore PC10-2.<br />
+Anyway, the EMS and PSRAM emulated RAM Does not work, only the PMRAM RAM Emulation (With the pico memory) is working.<br />
+
+On some PC10, it work only in "Turbo" or "Double" Speed mode (Ctrl Alt+D or +T)<br />
