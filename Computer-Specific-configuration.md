@@ -45,3 +45,4 @@ The PicoMEM is tested successfully on my Commodore PC10-2.<br />
 Anyway, the EMS and PSRAM emulated RAM Does not work, only the PMRAM RAM Emulation (With the pico memory) is working.<br />
 
 On some PC10, it work only in "Turbo" or "Double" Speed mode (Ctrl Alt+D or +T)<br />
+**New:** You can also test the Fast RAM Mode firmware. (_FR)
