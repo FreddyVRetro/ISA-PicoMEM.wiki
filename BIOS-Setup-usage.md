@@ -1,14 +1,22 @@
 
+The PicoMEM has an internal BIOS Setup allowing to configure the board completely.<br />
+<br />
+However, part of the settings, the one needing to be configured at the PC Start can be configured with a text file named "config.txt" <br />
+ROM Base Port, Setup menu startup time, IRQ...
 
 ## Main Menu
 
-The Main Menu display the detected System (Before upgrade) RAM, and the Detected Hardware IRQ.
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.jpg" align="middle" height=40% width=40% ></a>
 
-* Fast Boot : Reduce the Wait time for the BIOS Setup and Boot when On.
+The Main Menu display the detected System (Before upgrade) RAM, number of Floppy and HDD and the Detected Hardware IRQ.<br />
+
+If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
+
+- _**Fast Boot**_ : Reduce the Wait time for the BIOS Setup and Boot when On.
 
 ## Memory Menu (RAM Expansion)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=50% width=50% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
 
 In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.
 The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.
@@ -46,7 +54,7 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 
 ## Disk Menu (HDD/Floppy images)
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=50% width=50% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=40% width=40% ></a>
 
 ! Can Work only if the MicroSD is inserted and Detected.
 
@@ -55,7 +63,8 @@ The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
 
 The PicoMEM will set the correct floppy geometry based on the files size.<br />
-Hard Disk Geometry will be set as **H:16, S:63, C:x** Then, **Image of disk with different Sector or Head count will not work !**<br />
+Hard Disk Geometry will be set as **H:16, S:63, C:x** <br />
+Then, **Image of disk with different Sector or Head count will not work !** (Small Compact Flash Image)<br />
 Images with the same number of Sector per Cylinder may be able to Boot but will not work.<br />
 
 Warning : The files name (excluding .img) **must not be longer that 13 Character**.
@@ -63,15 +72,17 @@ Warning : The files name (excluding .img) **must not be longer that 13 Character
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
 It is recommended to keep it On, except if other Disk ROM is present in the machine (Like XTIDE)
- - _**BOOT HDD Order :**_ Option no more displayed.
  - _**New Disk image :**_ You can create a new HDD image with this menu, it will ask you for the file name and its size in Mb.<br />
 The PicoMEM will clean the first Mb of the image and add a default MBR sector.
 
 
 ## Menu "Other" (Wifi/Diverse)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=50% width=50% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=40% width=40% ></a>
 
+- _**NE2000**_  <br />
+
+  Select the NE2000 Base Port : Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock and XT HDD can also use these ports.
 
 ## Other Infos
 
