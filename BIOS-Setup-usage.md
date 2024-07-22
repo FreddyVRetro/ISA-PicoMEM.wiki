@@ -68,7 +68,10 @@ It is recommended to keep it On, except if other Disk ROM is present in the mach
 The PicoMEM will clean the first Mb of the image and add a default MBR sector.
 
 
-## Advanced Menu (Wifi/Diverse)
+## Menu "Other" (Wifi/Diverse)
+
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=50% width=50% ></a>
+
 
 ## Other Infos
 
