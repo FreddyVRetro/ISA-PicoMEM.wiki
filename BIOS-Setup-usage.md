@@ -80,7 +80,12 @@ The PicoMEM will clean the first Mb of the image and add a default MBR sector.
 
 - _**NE2000**_  <br />
 
-  Select the NE2000 Base Port : Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock and XT HDD can also use these ports.
+  **Base Port** : Disable or select the Base Port.<br />
+Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock and XT HDD can also use these ports.<br />
+
+  **IRQ** : Define the Interrupt number to be used for NE2000. <br />
+This Interrupt should be different than the PicoMEM Hardware IRQ, to allow other fonction to work.<br />
+However, if you don't want to use other fonction with Interrupt, use the same IRQ will increase the compatibility.
 
 ## Other Infos
 
