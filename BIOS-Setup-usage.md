@@ -8,7 +8,7 @@ ROM Base Port, Setup menu startup time, IRQ...
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.JPG" align="middle" height=40% width=40% ></a>
 
-The Main Menu display the detected System (Before upgrade) RAM, number of Floppy and HDD and the Detected Hardware IRQ.<br />
+Display the detected System (Before upgrade) RAM, Number of hloppy and HDD and Hardware IRQ.<br />
 
 If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
