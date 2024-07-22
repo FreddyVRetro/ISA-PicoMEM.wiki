@@ -6,7 +6,7 @@ ROM Base Port, Setup menu startup time, IRQ...
 
 ## Main Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.jpg" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.JPG" align="middle" height=40% width=40% ></a>
 
 The Main Menu display the detected System (Before upgrade) RAM, number of Floppy and HDD and the Detected Hardware IRQ.<br />
 
