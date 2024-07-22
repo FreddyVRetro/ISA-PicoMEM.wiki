@@ -62,12 +62,13 @@ The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
 
-The PicoMEM will set the correct floppy geometry based on the files size.<br />
+**Important :** The PicoMEM will set the correct floppy geometry based on the files size.<br />
 Hard Disk Geometry will be set as **H:16, S:63, C:x** <br />
 Then, **Image of disk with different Sector or Head count will not work !** (Small Compact Flash Image)<br />
 Images with the same number of Sector per Cylinder may be able to Boot but will not work.<br />
 
-Warning : The files name (excluding .img) **must not be longer that 13 Character**.
+**Warning :** The files name (excluding .img) **must not be longer that 13 Character**.<br />
+              You can select up to 63 FDD or HDD image, support for Sub directory is planned.
 
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
