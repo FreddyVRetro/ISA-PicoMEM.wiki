@@ -56,10 +56,7 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 ## Disk Menu (HDD/Floppy images)
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=40% width=40% ></a>
 
-! Can Work only if the MicroSD is inserted and Detected.
-
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
-
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
 
 **Important :** The PicoMEM will set the correct floppy geometry based on the files size.<br />
