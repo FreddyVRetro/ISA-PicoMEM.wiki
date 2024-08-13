@@ -46,3 +46,9 @@ Anyway, the EMS and PSRAM emulated RAM Does not work, only the PMRAM RAM Emulati
 
 On some PC10, it work only in "Turbo" or "Double" Speed mode (Ctrl Alt+D or +T)<br />
 **New:** You can also test the Fast RAM Mode firmware. (_FR)
+
+# Monotech NuXT Computer <br />
+
+Don't forget to disable the Upper memory zone where the PicoMEM BIOS is placed. (See the Issue #13)<br />
+(https://github.com/monotech/NuXT/)
+
