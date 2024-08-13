@@ -98,15 +98,17 @@ Please verify that the SSID/Password is correctly set in the wifi.txt file<br />
 The PC needs an IP Address. if you use mTCP, regularly refresh the IP with the DHCP command.<br />
 More globally, check mTCP Web site for more troubleshooting.<br />
 
-## EMS: Why the PicoMEM does not let me enable EMS ?
+## EMS: Why the PicoMEM does not let me enable EMS ?<br />
 
 To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.
 
-## Floppy : Can I change a Floppy after DOS Boot ?
+## Floppy : Can I change a Floppy after DOS Boot ?<br />
 
-Yes, select an other image (A: Only) Press Left Ctrl + Shift +F2
+Yes, You need first to install the keyboard shortcut interrupt with the PMINIT utility:<br />
+PMINIT /k <br />
+Then, to select an other image, (A: Only) Press Left Ctrl + Shift +F2
 
-## Floppy : Why the boot on real Floppy Does not work ?
+## Floppy : Why the boot on real Floppy Does not work ?<br />
 
 Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot on a Floppy, you may have to disable all the Memory emulation.<br />
 The crash may occur only on DOS 6.0 as it use the higher memory space as disk buffer.<br />
