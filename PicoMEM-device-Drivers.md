@@ -20,6 +20,13 @@ https://forum.vcfed.org/index.php?threads/loading-dos-high-on-a-xt.32320/
 
 # PM2000 : Network Packet Driver
 
-As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne2000 With parameters auto detection (IRQ and Port)
+As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne2000 With parameters auto detection (IRQ and Port)<br />
+Then, unlike ne2000.exe, it does not load the driver if the ne2000 is not detected.<br />
 
-Then, unlike ne2000.exe, it does not load the driver if the ne2000 is not detected.
+# PMINIT.EXE
+
+PicoMEM Initialisation tool.<br />
+I will regularly update the tools to add init fonctions when DOS is Booted.<br />
+
+To enable the Key Shortcut: (Left Shift + Ctrl + F1 for information and F2 For A: Floppy change)<br />
+PMINIT /k
