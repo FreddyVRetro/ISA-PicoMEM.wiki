@@ -25,7 +25,6 @@ Then, unlike ne2000.exe, it does not load the driver if the ne2000 is not detect
 
 # PMINIT : Initialisation and configuration tool.
 
-PicoMEM Initialisation tool.<br />
 I will regularly update the tools to add init fonctions when DOS is Booted.<br />
 
 To enable the Key Shortcut: (Left Shift + Ctrl + F1 for information and F2 For A: Floppy change)<br />
