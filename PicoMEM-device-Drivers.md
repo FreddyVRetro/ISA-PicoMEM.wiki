@@ -23,7 +23,7 @@ https://forum.vcfed.org/index.php?threads/loading-dos-high-on-a-xt.32320/
 As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne2000 With parameters auto detection (IRQ and Port)<br />
 Then, unlike ne2000.exe, it does not load the driver if the ne2000 is not detected.<br />
 
-# PMINIT.EXE
+# PMINIT : Initialisation and configuration tool.
 
 PicoMEM Initialisation tool.<br />
 I will regularly update the tools to add init fonctions when DOS is Booted.<br />
