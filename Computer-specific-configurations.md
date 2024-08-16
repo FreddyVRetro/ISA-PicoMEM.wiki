@@ -5,6 +5,7 @@
 ### With a Legacy HDD (XTA, Filecard, IDE):<br />
 When an existing Legacy HDD is present, it will be put as HDD0.<br />
 If you want to add a PicoMEM disk image, place it as HDD1.<br />
+In the recent firmware, you can replace HDD0 with an image, but the existing disk will no more be accessible.
 
 **For Firmware <= 28 June :**<br />
 The PicoMEM Will boot only on the HDD0 and HDD0 is always the existing disk. <br />
