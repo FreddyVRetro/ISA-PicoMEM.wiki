@@ -53,3 +53,14 @@ On some PC10, it work only in "Turbo" or "Double" Speed mode (Ctrl Alt+D or +T)<
 Don't forget to disable the Upper memory zone where the PicoMEM BIOS is placed. (See the Issue #13)<br />
 (https://github.com/monotech/NuXT/)
 
+# IBM 5150
+
+Early verion of the IBM 5150 does not support optional ROM. <br />
+Then, PicoMEM (Or Even XTIDE) will not work work with it. <br />
+
+**Minimal version : 10/27/82** <br />
+
+**References:** <br />
+https://www.minuszerodegrees.net/5150/bios/5150_bios_revisions.htm <br />
+https://www.minuszerodegrees.net/5150/motherboard/5150_u33.htm
+
