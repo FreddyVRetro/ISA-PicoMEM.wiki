@@ -39,7 +39,7 @@ Enable the option "Exclude Video RAM* in the RAM emulation menu.
 - EMS Does not work.<br />
 - As the ISA timings are not standard in this mode, it is not guaranteed to work on all the Book8088.
 
-# Commodore PC10 / PC20:
+# Commodore PC10 / PC20
 
 The PicoMEM is tested successfully on my Commodore PC10-2.<br />
 Anyway, the EMS and PSRAM emulated RAM Does not work, only the PMRAM RAM Emulation (With the pico memory) is working.<br />
