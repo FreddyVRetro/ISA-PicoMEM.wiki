@@ -10,6 +10,7 @@ If it is not the case:
    See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))<br />
   **NEW :** You can now configure the base adddress directly in a config file (config.txt) More infos there :<br />
    https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images
+- You can try the "FAST RAM" Mode firmware.<br />
 - The PicoMEM May not be compatible with your machine.<br /> 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
 
