@@ -7,7 +7,7 @@ When an existing Legacy HDD is present, it will be put as HDD0.<br />
 If you want to add a PicoMEM disk image, place it as HDD1.<br />
 
 **For Firmware <= 28 June :**<br />
-The PicoMEM Will boot only on the HDD0. <br />
+The PicoMEM Will boot only on the HDD0 and HDD0 is always the existing disk. <br />
 Then, if the computer disk is not bootable, it is not possible to Boot the machine on a disk.<br />
 
 ### With an XTIDE:<br />
