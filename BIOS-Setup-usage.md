@@ -30,7 +30,7 @@ The only way to extend the Memory with a 1MB capable board is one of these 3 Met
 
 ### How does it work ?
 
-The PicoMEM can use 128KB of the Pi Pico internal RAM or an External Memory Chip (PSRAM) connected via an [SPI Link](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface).
+The PicoMEM can use 128KB of the Pi Pico internal RAM or an External Memory Chip (PSRAM) connected via an [SPI Link](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface).<br />
 The Pico RAM is fast enaugh to have the RAM Emulated with No Wait State on the ISA Bus.<br />
 To Have the PSRAM (8Mb) working, Wait States are added to the Memory Read/Write, then, RAM emulation using the PSRAM is slower.<br />
 Then, **you may notice slow down** if you move heavily used TSR or part of DOS to PSRAM emulated region.<br />
