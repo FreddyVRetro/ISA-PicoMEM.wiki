@@ -18,8 +18,8 @@ If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
 
-In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.
-The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.
+In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.<br />
+The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.<br />
 
 As the PicoMEM is a 8Bit ISA Card, it can see only 1MB of Memory, then 16 Segment in total (0 to F)
 
@@ -31,8 +31,9 @@ The only way to extend the Memory with a 1MB capable board is one of these 3 Met
 ### How does it work ?
 
 The PicoMEM can use 128KB of the Pi Pico internal RAM or an External Memory Chip (PSRAM) connected via an [SPI Link](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface).
-The Pico RAM is fast enaugh to have the RAM Emulated with No Wait State on the ISA Bus.
-To Have the PSRAM (8Mb) working, Wait States are added to the Memory Read/Write, then, RAM emulation using the PSRAM is slower.
+The Pico RAM is fast enaugh to have the RAM Emulated with No Wait State on the ISA Bus.<br />
+To Have the PSRAM (8Mb) working, Wait States are added to the Memory Read/Write, then, RAM emulation using the PSRAM is slower.<br />
+Then, **you may notice slow down** if you move heavily used TSR or part of DOS to PSRAM emulated region.<br />
 
 ### How can I extend the PC Memory?
 
@@ -71,8 +72,7 @@ Images with the same number of Sector per Cylinder may be able to Boot but will 
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
 It is recommended to keep it On, except if other Disk ROM is present in the machine (Like XTIDE)
  - _**New Disk image :**_ You can create a new HDD image with this menu, it will ask you for the file name and its size in Mb.<br />
-The PicoMEM will clean the first Mb of the image and add a default MBR sector.
-
+The PicoMEM will clean the first Mb of the image and add a default MBR sector.<br />
 
 ## Menu "Other" (Wifi/Diverse)
 
