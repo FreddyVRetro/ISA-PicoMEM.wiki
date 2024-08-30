@@ -41,11 +41,11 @@ Files can be copied back and forth freely.<br />
 Website - http://www.ltr-data.se/opencode.html/#ImDisk<br />
 GitHub - https://github.com/LTRData/ImDisk<br />
 
-**Method 3:** Arsenal Image Mounter - https://arsenalrecon.com/products/arsenal-image-mounter<br />
-and GitHub https://github.com/ArsenalRecon/Arsenal-Image-Mounter
-
-**Method 4:** Disk Flashback <br />
+**Method 3:** Disk Flashback <br />
 Website - https://robsmithdev.co.uk/diskflashback
+
+**Method 4:** Arsenal Image Mounter - https://arsenalrecon.com/products/arsenal-image-mounter<br />
+and GitHub https://github.com/ArsenalRecon/Arsenal-Image-Mounter
 
 # Making Floppy or Disk Images on a Modern Windows Machine
 
