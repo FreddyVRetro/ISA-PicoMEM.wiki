@@ -25,4 +25,4 @@ The PicoMEM will be able to emulate the Tandy, CMS audio without problem, as wel
 Currently, the PicoMEM must stop the Audio mixing during disk access.
 
 Then, when a game load data while having music playing, the sound may start to cut.<br />
-to avoid this, Audio id calculated in advance so that the sound does not cut during short (few sectors) disk access.
+to avoid this, Audio is calculated in advance so that the sound does not cut during short disk access. (few sectors) 
