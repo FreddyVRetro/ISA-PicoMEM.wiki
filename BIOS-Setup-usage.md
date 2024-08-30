@@ -14,7 +14,7 @@ If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
 - _**Fast Boot**_ : Reduce the Wait time for the BIOS Setup and Boot when On.
 
-## Memory Menu (RAM Expansion)
+## Memory Menu (RAM/EMS)
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
 
@@ -53,7 +53,7 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
   They are present to remind me that I have to do it :)
 
 
-## Disk Menu (HDD/Floppy images)
+## Disk Menu (HDD/Floppy)
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=40% width=40% ></a>
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
