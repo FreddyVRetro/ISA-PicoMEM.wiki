@@ -1,6 +1,6 @@
 # Floppy images How To
 
-To learn more on Floppy disk iéages, go to this Article :
+To learn more on Floppy disk images, go to this Article :
 https://adafruit-playground.com/u/AnneBarela/pages/ms-dos-disk-images
 
 Images included in the PicoMEM GitHub:
