@@ -1,4 +1,4 @@
-# ISA PicoMEM Floppy images How To
+# Floppy images How To
 
 To learn more on Floppy disk iéages, go to this Article :
 https://adafruit-playground.com/u/AnneBarela/pages/ms-dos-disk-images
@@ -7,7 +7,7 @@ Images included in the PicoMEM GitHub:
  - sv86-720.img : Bootable Svarog86 FreeDOS Distribution : https://svarog86.sourceforge.net/ 
  - Blank images of all size : https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images/FDD/Blank%20images
 
-### Operating System Floppy Boot Images on the Internet
+### OS Floppy Boot Images
 
 Site that has MS-DOS 3 to 6: https://www.allbootdisks.com/download/dos.html (tested ok)<br />
 Site that has DOS 1 to 7.1: https://winworldpc.com/product/ms-dos/1x (untested)<br />
@@ -16,10 +16,9 @@ SvarDOS (New relase of Swarog86): http://svardos.org/<br />
 
 Site that Malwarebytes flags as having riskware: bootdisk.com (BEWARE)
 
-### Software Floppy Images on the Internet
+### Software Floppy Images
 
 Software: https://www.goodolddays.net/diskimages/ (untested)
-
 
 ### Using Floppy Images on PicoMEM
 
@@ -31,7 +30,6 @@ For more information, see https://www.dosdays.co.uk/topics/floppy_disk_images.ph
 - The file name (excluding .img) must not be longer that 13 Character, otherwise, the file will not be listed.<br /
 
 Floppy image Guide Written with Anne Barela / Adafruit
-
 
 # Manipulating Floppy and Disk Images in Modern Windows
 
