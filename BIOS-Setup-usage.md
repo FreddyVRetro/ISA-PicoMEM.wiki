@@ -85,7 +85,12 @@ Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock
 
   **IRQ** : Define the Interrupt number to be used for NE2000. <br />
 This Interrupt should be different than the PicoMEM Hardware IRQ, to allow other fonction to work.<br />
-However, if you don't want to use other fonction with Interrupt, use the same IRQ will increase the compatibility.
+However, if you don't want to use other fonction with Interrupt, use the same IRQ will increase the compatibility.<br />
+> To use NE2000 under windows, set the Pico IRQ to 3 and NE2000 to 3, network should be recognized (Windows 95/98)
+
+NE2000 emulation is done through the Wifi : Place the SSID and password on a wifi.txt file on the SD ROOT.<br />
+The Pi Pico Wifi chip is not really strong and in case of metal case, the wifi signal is reduced.<br />
+It is highly recommended to have your wifi Access point close to the PC.
 
 ## Other Infos
 
