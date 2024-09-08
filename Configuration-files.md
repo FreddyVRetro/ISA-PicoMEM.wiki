@@ -13,7 +13,7 @@ BIOS 0 will disable the PicoMEM BIOS emulation but still keep the PicoMEM ports 
 This allow to start the setup even if the PC BIOS redirect the BootStrap interrupt after the PicoMEM Init (for Book8088 For example)<br />
 This parameter may not work in some machines, as the BIOS is not totally initialized at the begining. (Missing Keyboard or timer init)<br />
 
-The config.txt is supported from the may 28 firmware version.
+**Warning:** The config.txt is supported from the may 28 firmware version.
 
 # WIFI.TXT
 
