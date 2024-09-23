@@ -64,3 +64,10 @@ Then, PicoMEM (Or Even XTIDE) will not work work with it. <br />
 https://www.minuszerodegrees.net/5150/bios/5150_bios_revisions.htm <br />
 https://www.minuszerodegrees.net/5150/motherboard/5150_u33.htm
 
+# Amstrad PPC640 / PPC512
+
+Somebody recntly solved Boot issue by changing one capacitor on the ISA extention Board.
+IF it can help someone else, here is the link:
+https://github.com/FreddyVRetro/ISA-PicoMEM/issues/53
+
+
