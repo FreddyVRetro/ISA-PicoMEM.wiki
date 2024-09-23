@@ -2,8 +2,9 @@
 
 During the Startup, the PicoMEM BIOS page should be visible.
 
-If it is not the case:
+**If it is not the case:**
 - Check if your machine is not in the not supported machine list on the Git Home page.
+- Try different BIOS Base Address with the "BIOS xxxx" command in the config.txt file.
 - There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.<br />
   C8 means the BIOS Base address is at C8000h (Hexa), D0 for D0000h.<br />
   If the Board does not start with one image, you can try the other image.<br />
