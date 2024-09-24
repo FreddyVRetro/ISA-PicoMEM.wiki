@@ -64,6 +64,12 @@ Then, PicoMEM (Or Even XTIDE) will not work work with it. <br />
 https://www.minuszerodegrees.net/5150/bios/5150_bios_revisions.htm <br />
 https://www.minuszerodegrees.net/5150/motherboard/5150_u33.htm
 
+# IBM PS/1
+
+Add these lines in the config.txt file : <br />
+BIOS C800<br />
+PREBOOT<br />
+
 # Amstrad PPC640 / PPC512
 
 Somebody recntly solved Boot issue by changing one capacitor on the ISA extention Board.
