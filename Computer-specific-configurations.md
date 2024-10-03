@@ -37,7 +37,7 @@ Enable the option "Exclude Video RAM* in the RAM emulation menu.
 
 **Note for the 8MHz Mode:**<br />
 - It is not stable in Battery mode only, you must plug an external power.<br />
-- EMS Does not work.<br />
+- **EMS and PSRAM emulated RAM** Does not work.<br />
 - As the ISA timings are not standard in this mode, it is not guaranteed to work on all the Book8088.
 
 # Commodore PC10 / PC20
