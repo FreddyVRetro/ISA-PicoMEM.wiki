@@ -33,4 +33,13 @@ https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/t
 **List of Hardware Interrupts**<br />
 https://en.wikipedia.org/wiki/Interrupt_request
 
+## To do list / Best to have ##
 
+- RTC (Real time Clock)
+- .ISO files support (And Boot)
+- Debug modes with SDCard text file log (PC debug and PicoMEM debug)
+- More sound cards
+- MIDI
+- More Floppy disk image formats
+- ISA resources "spy"
+- Serial port emulation for Mouse and Serial to USB or serial pin
