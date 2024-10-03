@@ -27,6 +27,14 @@ To avoid this, the PicoMEM ROM should be placed after it. (in the config.txt fil
 We can also force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
 
+## BIOS settings are not saved
+
+PicoMEM settings are saved on the PICOMEM.CFG file on the SD.<br />
+The PicoMEM display an error at boot if it can't save the config file.<br />
+
+You should check if the file is present and it should contains inside the name of the disk image you selected. (Open in an hex editor)<br />
+You can try to use another SD and / or delete the PICOMEM.CFG file if present.<br />
+
 ## BIOS Error : "Port not Detected"
 
 The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
@@ -91,6 +99,7 @@ If the Board Address displayed during initialisation is 03:03:03:03:03 .... Ther
 If another not usual value is displayed (always the same value), there is a port conflict with another board. (Or an RTC)<br />
 Verify that there is an interrupt detected by the PicoMEM (Should by 3,5 or 7, not 0)<br />
 PicoMEM Interrupt number is visible at Boot time and in the BIOS Setup first page.<br />
+Warning : Only IRQ <=7 are implemented.<br />
 
 **Check your Wifi**<br />
 The PicoMEM can't detect if the Wifi is really connected for the moment.<br />
@@ -102,7 +111,8 @@ More globally, check mTCP Web site for more troubleshooting.<br />
 
 ## EMS: Why the PicoMEM does not let me enable EMS ?<br />
 
-To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.
+To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.<br />
+You can correct this by moving the PicoMEM BIOS to the segment C (If it is in segment D)
 
 ## Floppy : Can I change a Floppy after DOS Boot ?<br />
 
