@@ -72,8 +72,14 @@ PREBOOT<br />
 
 # Amstrad PPC640 / PPC512
 
-Somebody recntly solved Boot issue by changing one capacitor on the ISA extention Board.
-IF it can help someone else, here is the link:
-https://github.com/FreddyVRetro/ISA-PicoMEM/issues/53
+The PPC604/512 may work or not depending on the expantion slot board used.<br />
 
+Somebody recntly solved Boot issue by changing one capacitor on the ISA extention Board. <br />
+IF it can help someone else, here is the link: <br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/issues/53 <br />
+
+# Toshiba T3100e / T3200e
+
+Some person got difficulties to have it working, you can find infos there :
+https://github.com/FreddyVRetro/ISA-PicoMEM/issues/7
 
