@@ -25,7 +25,7 @@ If XTIDE or MFM / SCSI BIOS start after PicoMEM one, **add PREBOOT** in the conf
 
 XT Hard drive often use the DMA. It is then not possible to use the PicoMEM with these disk and emulated RAM in this case.
 
-# How to use the PicoMEM with the Book8088 ?
+# Book8088
 
 To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTIDE BIOS<br />
 To do this, **add PREBOOT** in the config.txt file in the uSD home directory.
