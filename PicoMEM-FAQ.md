@@ -4,28 +4,27 @@ During the Startup, the PicoMEM BIOS page should be visible.
 
 **If it is not the case:**
 - Check if your machine is not in the not supported machine list on the Git Home page.
-- Try different BIOS Base Address with the "BIOS xxxx" command in the config.txt file.
-- There are 2 different PicoMEM Firmware images, the image name end with -C8 or -D0.<br />
-  C8 means the BIOS Base address is at C8000h (Hexa), D0 for D0000h.<br />
-  If the Board does not start with one image, you can try the other image.<br />
+- Try different BIOS Base Address with the "BIOS xxxx" command in the config.txt file:<br />
+   https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
    See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))<br />
-  **NEW :** You can now configure the base adddress directly in a config file (config.txt) More infos there :<br />
-   https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images
 - You can try the "FAST RAM" Mode firmware. (Mandatory for some Commodore PC, Schneider Euro PC1)<br />
 - The PicoMEM May not be compatible with your machine.<br /> 
 If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
+Also, PMINIT can tell you if the I/O port is visible and allow you to use the PicoMEM as a sound card.
 
 ## BIOS Does not start : I see Initialisation .... Done, but no setup menu
 
-The PicoMEM initialisation is in 2 Phases :<br />
-First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
-During the init, the PicoMEM BIOS redirect the Boot Strap interrupt to start the Setup.<br />
+Force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
+
+Explanation : The PicoMEM initialisation is in 2 Phases <br />
+- First, the PicoMEM BIOS is started, it will Display "Init....Done"<br />
+  During the init, the PicoMEM BIOS redirect the Boot Strap interrupt to start the Setup.<br />
+- Then, at the end if its initialisation, the PC BIOS Start the Boot Strap code : PicoMEM menu will appear.<br />
 
 If it does not start, it means that another board redirect the Boot Strap interrupt After the PicoMEM BIOS. (XTIDE, Disk ROM...)<br />
+To avoid this, the PicoMEM ROM should be placed after it.
 
-To avoid this, the PicoMEM ROM should be placed after it. (in the config.txt file)<br />
-We can also force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
-https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
 
 ## BIOS settings are not saved
 
