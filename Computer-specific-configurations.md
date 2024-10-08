@@ -15,10 +15,11 @@ Then, if the computer disk is not bootable, it is not possible to Boot the machi
 You need to place the XTIDE BIOS (ROM Address) Before the PicoMEM BIOS.<br />
 Then, it is recommended to place the XTIDE at C800 and the PicoMEM at D000.<br />
 You can only Boot on the PicoMEM Disk as the XTIDE will place its Disk after the PicoMEM ones.<br />
-**Note :** It may crash if you use more than 1 emulated disk<br />
-You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
 
-When there is an existing Disk on the PC, **you may need to add PREBOOT** in the config.txt file.
+**Note :** 
+- You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
+
+If XTIDE or MFM / SCSI BIOS start after PicoMEM one, **add PREBOOT** in the config.txt file.
 
 ### Other important point: 
 
@@ -27,8 +28,8 @@ XT Hard drive often use the DMA. It is then not possible to use the PicoMEM with
 # How to use the PicoMEM with the Book8088 ?
 
 To allow the PicoMEM to Start, the PicoMEM BIOS setup must start before the XTIDE BIOS<br />
-To do this, a special configuration was designed :<br /> 
-Add PREBOOT in the config.txt file in the uSD home directory. (Not implemented in April 24 Firmware)<br />
+To do this, **add PREBOOT** in the config.txt file in the uSD home directory.
+
 It is recommended to add BIOS C800 to place the PicoMEM BIOS at the begining of the extension ROM Address Space.<br />
 **A Book8088 config.txt example file is placed in the GitHub firmware directory**
 
