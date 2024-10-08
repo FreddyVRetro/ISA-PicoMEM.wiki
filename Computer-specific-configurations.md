@@ -18,6 +18,8 @@ You can only Boot on the PicoMEM Disk as the XTIDE will place its Disk after the
 **Note :** It may crash if you use more than 1 emulated disk<br />
 You also need to disable the "Use PicoMEM Boot code" to allow the XTIDE to Start.<br />
 
+When there is an existing Disk on the PC, **you may need to add PREBOOT** in the config.txt file.
+
 ### Other important point: 
 
 XT Hard drive often use the DMA. It is then not possible to use the PicoMEM with these disk and emulated RAM in this case.
@@ -80,6 +82,11 @@ https://github.com/FreddyVRetro/ISA-PicoMEM/issues/53 <br />
 
 # Toshiba T3100e / T3200e
 
-Some person got difficulties to have it working, you can find infos there :
+Some person got difficulties to have it working, you can find infos there : <br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/issues/7
 
+# TANDY 1000
+
+Tandy 1000 with Tandy Graphic (Before Tandy RLX) need a special parameter in config.txt <br />
+See this Wiki section for more infos : <br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
