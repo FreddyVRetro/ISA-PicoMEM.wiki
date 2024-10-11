@@ -1,18 +1,24 @@
 ## The PicoMEM BIOS Does not Start (With LED ON)
 
-During the Startup, the PicoMEM BIOS page should be visible.
+During the Startup, the PicoMEM BIOS page should be visible or at least, the message "PicoMEM - Init... "
 
 **If it is not the case:**
 - Check if your machine is not in the not supported machine list on the Git Home page.
 - Try different BIOS Base Address with the "BIOS xxxx" command in the config.txt file:<br />
-   https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
+   https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt<br />
    See this Wiki page for more infos on address: [8086 Memory Map](https://wiki.osdev.org/Memory_Map_(x86))<br />
 - You can try the "FAST RAM" Mode firmware. (Mandatory for some Commodore PC, Schneider Euro PC1)<br />
+- On Portable machine, plug the power if not done.
 - The PicoMEM May not be compatible with your machine.<br /> 
-If you have a Bootable DOS Floppy, you can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.
+
+If you have a Bootable DOS Floppy or a working STIDE/HDD:<br /> 
+You can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.<br /> 
+(Replace D000:0000 by another value if you modified the BIOS Address in the config.txt file)<br />
+You can also test the PicoMEM I/O Port, "i 2A0" should return 0 or at least a value not FF.
+
 Also, PMINIT can tell you if the I/O port is visible and allow you to use the PicoMEM as a sound card.
 
-## BIOS Does not start : I see Initialisation .... Done, but no setup menu
+## BIOS Does not start : I see "PicoMEM - Init.... Done", but no setup menu
 
 Force the PicoMEM Setup to start during the Optionnal ROM init: Add PREBOOT in the config.txt file like explained here:<br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
