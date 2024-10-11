@@ -11,7 +11,7 @@ During the Startup, the PicoMEM BIOS page should be visible or at least, the mes
 - On Portable machine, plug the power if not done.
 - The PicoMEM May not be compatible with your machine.<br /> 
 
-If you have a Bootable DOS Floppy or a working STIDE/HDD:<br /> 
+**If you have a Bootable DOS Floppy or a working STIDE/HDD:**<br /> 
 You can check if the PicoMEM BIOS is visible with the "d D000:0000" command under debug.<br /> 
 (Replace D000:0000 by another value if you modified the BIOS Address in the config.txt file)<br />
 You can also test the PicoMEM I/O Port, "i 2A0" should return 0 or at least a value not FF.
