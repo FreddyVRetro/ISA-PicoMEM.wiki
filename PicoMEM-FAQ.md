@@ -101,8 +101,10 @@ PicoMEM Interrupt number is visible at Boot time and in the BIOS Setup first pag
 Warning : Only IRQ <=7 are implemented.<br />
 
 **Check your Wifi**<br />
-The PicoMEM can't detect if the Wifi is really connected for the moment.<br />
+The PicoMEM will inform you if the wifi.txt file is missing, or if the SSID is not found.
 Please verify that the SSID/Password is correctly set in the wifi.txt file<br />
+It was seen as failing on iphones default name ssid due to the " ' " caracter.<br />
+You should change " myname's iphone" SSID to something without the '<br />
 
 **PC Network configuration**<br />
 The PC needs an IP Address. if you use mTCP, regularly refresh the IP with the DHCP command.<br />
