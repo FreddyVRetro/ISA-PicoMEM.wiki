@@ -91,3 +91,6 @@ https://github.com/FreddyVRetro/ISA-PicoMEM/issues/7
 Tandy 1000 with Tandy Graphic (Before Tandy RLX) need a special parameter in config.txt <br />
 See this Wiki section for more infos : <br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
+
+Tandy 1000 ROM Address can be a little tricky, for Tandy TL, a working location is D800.
+C000 or C800 work for Tandy 1000 HX (then probably SX)
