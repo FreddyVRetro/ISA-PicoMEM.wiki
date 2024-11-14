@@ -19,12 +19,14 @@ https://github.com/polpo/picogus/wiki/Building-your-PicoGUS#assembly-order
 - CMS / Game Blaster<br />
 - Tandy / SN76489<br />
 
-**Tandy emulation and PC AT**<br />
+**Tandy emulation and PC AT :**<br />
 The Games are programmed to use the Tandy chip on its default port : C0<br />
 On AT machines, this port is used by the DMA Controller, then the games need to be modified to be able to work.<br />
 
 There is link to Port redirector tools and various info on this Vogons Thread:<br />
-https://www.vogons.org/viewtopic.php?t=54249
+https://www.vogons.org/viewtopic.php?t=54249<br />
+
+Software like VGMPlay and Mod Master XT can modify the Tandy port natively.
 
 **Future:**<br />
 More Audio devices may be added in the future.
