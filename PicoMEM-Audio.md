@@ -16,9 +16,18 @@ https://github.com/polpo/picogus/wiki/Building-your-PicoGUS#assembly-order
 
 **Devices emulated:**<br />
 - Adlib (OPL2) using the emu8950 code : https://github.com/digital-sound-antiques/emu8950<br />
+- CMS / Game Blaster<br />
+- Tandy / SN76489<br />
+
+**Tandy emulation and PC AT**
+The Games are programmed to use the Tandy chip on its default port : C0
+On AT machines, this port is used by the DMA Controller, then the games need to be modified to be able to work.
+
+There is link to Port redirector tools and various info on this Vogons Thread:
+https://www.vogons.org/viewtopic.php?t=54249
 
 **Future:**<br />
-The PicoMEM will be able to emulate the Tandy, CMS audio without problem, as well as add some audio notification like when USB is plugged.
+More Audio devices may be added in the future.
 
 # Limitations
 
