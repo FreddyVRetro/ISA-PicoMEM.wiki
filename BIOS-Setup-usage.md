@@ -37,21 +37,22 @@ Then, **you may notice slow down** if you move heavily used TSR or part of DOS t
 
 ### How can I extend the PC Memory?
 
-- **Add EMS:** You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_). 
-
-EMS can be used only if the Segment D or E are available.
-The PicoMEM emulate the LOTech EMS Board, then, to use EMS, you will have to install the LTEMM or PMEMM Driver.
+- **Add EMS:** You need to select an I/O Port and a base Address (_**EMS Port**_ / _**EMS Addr**_).<br />
+EMS can be used only if the Segment D or E are available.<br />
+!! EMS can't be enabled if the PSRAM test fail or PSRAM is disables.<br />
+The PicoMEM emulate the LOTech EMS Board, then, to use EMS, you will have to install the LTEMM or PMEMM Driver.<br />
 
 - **Add Conventionnal / UMA:** This is done with the _**PM RAM Extension**_ and _**PSRAM Extension**_ Options.<br />
 You can select if you want to extend only with fast memory or extend all the PC RAM.<br />
 
 - _**Exclude Video Segment**_ : EGA and VGA Memory (In Segment A) may not be detected by the PicoMEM. to avoid Conflict, you MUST Have this option On if you don't use a MDA or CGA Video card.<br />
+
 - _**Maximize Conv Memory**_ : This Option ask the PicoMEM to extend the Conventionnal Memory Above the 640Kb. You can then have 736Kb of RAM with a CGA Video or 706Kb with an MDA.<br />
 
 If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Breaking the DOS 640k barrier" ](https://www.youtube.com/watch?v=Xcc_D7q9bQs&t=208s) Video.
 
 - _**ROM0 and ROM1 Image**_ are menu that will allow to use files as an [Option ROM](https://en.wikipedia.org/wiki/Option_ROM). **NOT IMPLEMENTED**<br />
-  They are present to remind me that I have to do it :)
+  **New:** Menu removed on the latest firmware version.<br />
 
 
 ## Disk Menu (HDD/Floppy)
@@ -95,6 +96,7 @@ It is highly recommended to have your wifi Access point close to the PC.
 ## Other Infos
 
 The PicoMEM BIOS Still contains some menu/Item not Active :<br />
+REMOVED in the latest firmware revision.
 
 Memory:<br />
 - ROM Files not implemented yet.
