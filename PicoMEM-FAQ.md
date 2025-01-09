@@ -40,12 +40,31 @@ The PicoMEM display an error at boot if it can't save the config file.<br />
 You should check if the file is present and it should contains inside the name of the disk image you selected. (Open in an hex editor)<br />
 You can try to use another SD and / or delete the PICOMEM.CFG file if present.<br />
 
-## BIOS Error : "Port not Detected"
+## BIOS Error : "IO Port Error"
 
 The PicoMEM I/O Port may not be detected in case of conflict or if the ISA BUS Timing for I/O is not correct for the PicoMEM (Not compatible)<br />
 The PicoMEM needs the ports 2A0h to 2A3h to be available.<br />
 There is actually no way to change the PicoMEM Base Port. <br />
 If you are in this case, you should reach FreddyV for support/Help.
+
+## BIOS Error : "BIOS Memory Error"
+
+There is 8KB of emulated RAM just after the BIOS ROM (Base ROM Address+8KB)<br />
+This RAM test did fail.<br />
+Verify that there is no conflict in the ROM base address with something else. (Change the base address via the config.txt file)<br />
+You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.<br />
+
+## BIOS Error : "Memory Error: PC Cache enabled or Command error"
+
+This error occurs when there is memory cache enabled at the PicoMEM BIOS address range.<br />
+There is generally BIOS option to disable Cache in the "Optionnal ROM" Address space.<br />
+If not, the PicoMEM fonctionality needing RAM emulation will not work.<br />
+
+## BIOS Error : "RAM: Fail"
+
+The RAM test result displayed at the BIOS Startup is the PSRAM test.<br />
+The PSRAM may fail if there is a problem with the MicroSD.<br />
+If there is no RAM failure with the MicroSD removed, your MicroSD may be damaged or not compatible.<br />
 
 ## USB Mouse : How to use it and compatibility ?
 
@@ -127,6 +146,11 @@ Yes, You need first to install the keyboard shortcut interrupt with the PMINIT u
 PMINIT /k <br />
 Then, to select an other image, (A: Only) Press Left Ctrl + Shift +F2
 
+## Floppy : When I hot swap a disk image, it is not recognized. ?<br />
+
+Hot swap of floppy with different size does not work.<br />
+Ensure that you swap disk with the same size. (Only 1.44MB, 720KB...)<br />
+
 ## Floppy : Why the boot on real Floppy Does not work ?<br />
 
 Currently, the PicoMEM emulated MEMORY Does not support DMA: If you want to Boot on a Floppy, you may have to disable all the Memory emulation.<br />
@@ -145,7 +169,7 @@ Then, the problem is most likely an image error, a conflict or a Memory issue on
 - IF the machine is a laptop or an homebrew computer, try tu add the Power supply or to change it.<br />
 - You can also try diferent PicoMEM firmware version to check if it make any difference.<br />
 - Ultimately, the PicoMEM RAM emulation may have a problem, but as of now, it had the same timing as the ROM emulation and as the BIOS Did start, it means it is reliable.<br />
-  
+ 
 ## HDD image : Can I use a Compact Flash dump or 86BOX Image ?
 
 The PicoMEM is working like DOSBOX for the Disk Geometry : It assume that the number of Sectors and Heads are fixed.<br />
@@ -171,15 +195,9 @@ A way to improve it:
 
 An update in the picoMEM to add FAT cache is planned for the future.
 
-## HDD : Got an error when trying to access E: with 3 images
+## HDD : Got an error when trying to access "E:" with 3 images
 
 DOS < Revision 4 Does not support more than 2 Hard Drive.
 
-## BIOS Error : "BIOS Memory Error"
 
-The PicoMEM BIOS did fail its RAM Test.
-
-You can try the other Firmware (Other BASE Address) or the PicoMEM is not fast enaugh to emulate RAM on your machine ISA BUS.<br />
-Verify that there is no conflict in the ROM base address with something else. (Change the base address via the config.txt file)<br />
-You can also try to adjust the ISA Timing in the BIOS (It is possible on some PC) to reduce the ISA BUS Clock or add Wait States on Memory signals.<br />
 
