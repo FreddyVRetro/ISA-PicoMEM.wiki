@@ -94,3 +94,11 @@ https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
 
 Tandy 1000 ROM Address can be a little tricky, for Tandy TL, a working location is D800.<br />
 C000 or C800 work for Tandy 1000 HX (then probably SX)
+
+# TANDY 1000 RLX / RSX HD
+
+It seems that some of these Tandy 1000 can't work with XTIDE and PicoMEM.<br />
+a New BIOS developepd by solve the issue : <br />
+
+https://forum.vcfed.org/index.php?threads/picomem-project-pi-pico-on-an-isa-board.1241199/page-17#post-1424729<br />
+https://forum.vcfed.org/index.php?threads/tandy-1000-rlx-and-rsx-bios-modifications.1246429/
