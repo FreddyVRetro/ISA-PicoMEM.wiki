@@ -16,8 +16,8 @@ You can check if the PicoMEM BIOS is visible with the "d D000:0000" command unde
 (Replace D000:0000 by another value if you modified the BIOS Address in the config.txt file)<br />
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/MEMTEST.JPG" align="middle" height=50% width=50% ></a>
 
-You can also test the PicoMEM I/O Port, "i 2A0" should return 0 or at least a value not FF.
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/IOTEST.JPG" align="middle" height=20% width=20% ></a>
+You can also test the PicoMEM I/O Port, "i 2A0" should return 0 or at least a value not FF.<br />
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/IOTEST.JPG" align="middle" height=15% width=15% ></a>
 
 Also, PMINIT can tell you if the I/O port is visible and allow you to use the PicoMEM as a sound card.
 
