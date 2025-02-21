@@ -6,7 +6,7 @@ ROM Base Port, Setup menu startup time, IRQ...
 
 ## Main Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.JPG" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.JPG" align="middle" height=60% width=60% ></a>
 
 Display the detected System (Before upgrade) RAM, Number of hloppy and HDD and Hardware IRQ.<br />
 
@@ -16,7 +16,7 @@ If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
 ## Memory Menu (RAM/EMS)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=60% width=60% ></a>
 
 In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.<br />
 The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.<br />
@@ -56,7 +56,7 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 
 ## Disk Menu (HDD/Floppy)
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=60% width=60% ></a>
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
@@ -77,7 +77,7 @@ The PicoMEM will clean the first Mb of the image and add a default MBR sector.<b
 
 ## Menu "Other" (Wifi/Diverse)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=40% width=40% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=60% width=60% ></a>
 
 - _**NE2000**_  <br />
 
