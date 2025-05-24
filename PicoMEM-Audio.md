@@ -38,14 +38,14 @@ https://www.vogons.org/viewtopic.php?t=54249<br />
 
 Software like VGMPlay and Mod Master XT can modify the Tandy port natively.
 
-# CMS/GameBlaster :<br />
+# CMS/GameBlaster<br />
 
 The Creative Music System is the first Creative sound card, made of 2x Phillips SAA1099 Chip.<br />
 
 VGM Wiki : https://www.vgmpf.com/Wiki/index.php?title=Creative_Music_System<br />
 Games supporting CMS : https://www.mobygames.com/attributes/attribute/42/<br />
 
-# Mindscape Music Board :<br />
+# Mindscape Music Board<br />
 
 The Mindscape Music Board use 2x AY-3-8910 audio chip.<br />
 It is supported by only one application and maybe one or two games.<br />
