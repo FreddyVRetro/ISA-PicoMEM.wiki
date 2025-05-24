@@ -57,9 +57,9 @@ I am currently updating Mod Master XT to support it.<br />
 
 Aditionnal registers are added to allow for Clock frequency change.<br />
 
-ian VGMPlay supporting the Mindscape : https://github.com/ianromanick/vgmplay
-Trixter Mindscape Video : https://www.youtube.com/watch?v=Eeo4INoGyRY
-Mindscape files/resources : http://archives.oldskool.org/pub/drivers/Mindscape/Music%20Board/
+ian VGMPlay supporting the Mindscape : https://github.com/ianromanick/vgmplay <br />
+Trixter Mindscape Video : https://www.youtube.com/watch?v=Eeo4INoGyRY <br />
+Mindscape files/resources : http://archives.oldskool.org/pub/drivers/Mindscape/Music%20Board/ <br />
 
 # Limitations
 
