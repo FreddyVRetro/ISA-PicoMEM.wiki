@@ -41,7 +41,7 @@ As the PicoMEM is ne2000 compatible, PM2000 is exactly the same driver as the ne
 Then, unlike ne2000.exe, it does not load the driver if the ne2000 is not detected.<br />
 
 
-## PMDFS.EXE<br />
+## PMDFS.EXE : Use USB and SD disk under DOS<br />
 
 This driver will map the MicroSD and one USB dongle as "FileShare / Network redirector" type drive.<br />
 Using this driver, you can hotplug, copy files from an USB, and store whatever you want to the MicroSD directly, even edit the PicoMEM Config files.<br />
@@ -63,8 +63,7 @@ Example: pmdfs S-D U-E<br />
 
 Warning : This driver can't be used if the PicoMEM BIOS is not loaded.<br />
 
-
-## ASTCLOCK.COM<br />
+## ASTCLOCK.COM : PicoMEM RTC emulation<br />
 
 The PicoMEM added the first AST 6 Pack board RTC emulation.<br />
 
