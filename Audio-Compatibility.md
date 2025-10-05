@@ -32,10 +32,10 @@ Sound Blaster to be released on the October/November Firmware
 ## Games
 
 Test done on a Pentium 75.
-Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.
-Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them....
-**Due to its emulation nature, Sound Does not work if EMM386 is loaded with Protected mode games.**
-Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.
+Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.<br />
+Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them....<br />
+**Due to its emulation nature, Sound Does not work if EMM386 is loaded with Protected mode games.**<br />
+Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.<br />
 
 | Status | Name | Notes |
 |---|---|---|
@@ -72,4 +72,8 @@ Sometimes, a game fail to init SB and crash the sound, so, other games will fail
 
 # Tandy 3-Voice
 
+Check the Audio section or the Wiki to see how to use the Tandy sound card.
+
 # CMS/Game Blaster
+
+Should work with all the CMS compatible games
