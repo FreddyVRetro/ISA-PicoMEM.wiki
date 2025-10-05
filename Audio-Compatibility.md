@@ -34,7 +34,7 @@ Sound Blaster to be released on the October/November Firmware
 Test done on a Pentium 75.
 Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.
 Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them....
-Due to its emulation nature, Sound Does not work if EMM386 is loaded.
+**Due to its emulation nature, Sound Does not work if EMM386 is loaded with Protected mode games.**
 Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.
 
 | Status | Name | Notes |
@@ -47,19 +47,19 @@ Sometimes, a game fail to init SB and crash the sound, so, other games will fail
 | 🟢 | Day of the Tentacle | |
 | 🟢 | Death Rally | |
 | 🟢 | Descent | |
-| 🟢 | Doom | V1.9 and don't use EMM386  |
-| 🟢 | Doom II |  |
+| 🟢 | Doom | V1.9 minimul, Don't work with EMM386  |
+| 🟢 | Doom II | Don't work with EMM386 |
 | 🛑 | Dune | Adlib Ok, Digital not detected |
 | 🟢 | Dune 2 | |
-| 🟢 | Duke Nukem 3D | | 
+| 🟢 | Duke Nukem 3D | Don't work with EMM386 | 
 | 🛑 | Dyna Blaster | Music Ok, Sound PC Speaker|
 | ⚠️ | Epic Pinball | Problem of music tempo |
 | 🛑 | Earthworm Jim (DSIK) | No sound |
 | 🟢 | Flying Tigers (DSIK) | |
-| 🟢 | Heretic | |
-| 🟢 | Hexen | |
+| 🟢 | Heretic | Don't work with EMM386 |
+| 🟢 | Hexen | Don't work with EMM386 |
 | 🟢 | Hocus Pocus | |
-| 🟢 | Jazz Jackrabbit | |
+| 🟢 | Jazz Jackrabbit | Don't work with EMM386 |
 | 🛑 | LBA | Crash at the begining  |
 | 🛑 | Lemmings 2 | No digital sound |
 | 🟢 | One Must Fall |  |
