@@ -6,7 +6,7 @@ ROM Base Port, Setup menu startup time, IRQ...
 
 ## Main Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN.JPG" align="middle" height=60% width=60% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN2.JPG" align="middle" height=60% width=60% ></a>
 
 Display the detected System (Before upgrade) RAM, Number of hloppy and HDD and Hardware IRQ.<br />
 
@@ -16,7 +16,7 @@ If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
 ## Memory Menu (RAM/EMS)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM.jpg" align="middle" height=60% width=60% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM2.jpg" align="middle" height=60% width=60% ></a>
 
 In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.<br />
 The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.<br />
@@ -56,7 +56,7 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 
 ## Disk Menu (HDD/Floppy)
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK.jpg" align="middle" height=60% width=60% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK2.jpg" align="middle" height=60% width=60% ></a>
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
@@ -75,9 +75,14 @@ It is recommended to keep it On, except if other Disk ROM is present in the mach
  - _**New Disk image :**_ You can create a new HDD image with this menu, it will ask you for the file name and its size in Mb.<br />
 The PicoMEM will clean the first Mb of the image and add a default MBR sector.<br />
 
+## Audio Menu
+
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_AUDIO.jpg" align="middle" height=60% width=60% ></a>
+
+
 ## Menu "Other" (Wifi/Diverse)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER.jpg" align="middle" height=60% width=60% ></a>
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER2.jpg" align="middle" height=60% width=60% ></a>
 
 - _**NE2000**_  <br />
 
@@ -89,9 +94,26 @@ This Interrupt should be different than the PicoMEM Hardware IRQ, to allow other
 However, if you don't want to use other fonction with Interrupt, use the same IRQ will increase the compatibility.<br />
 > To use NE2000 under windows, set the Pico IRQ to 3 and NE2000 to 3, network should be recognized (Windows 95/98)
 
-NE2000 emulation is done through the Wifi : Place the SSID and password on a wifi.txt file on the SD ROOT.<br />
+**NE2000 emulation is done through the Wifi :** Place the SSID and password on a wifi.txt file on the SD ROOT.<br />
 The Pi Pico Wifi chip is not really strong and in case of metal case, the wifi signal is reduced.<br />
-It is highly recommended to have your wifi Access point close to the PC.
+It is highly recommended to have your wifi Access point close to the PC.<br />
+
+A packet Driver (pm2000.exe) is needed under DOS, see the drivers section for more infos.
+
+- _**USB Joystick**_  <br />
+
+Select On to enable Joystick emulation via an USB Joystick.<br />
+Supported Joystick : 
+- XBOX 360, XBOX One
+- PS3
+- XInput (Windows Standard Joystick)
+
+**WARNING** : Will not work if a Joystick card is present or Joystick port present on a Sound Card. (Need to disable it)
+
+## Tools Menu
+
+<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_TOOLS.jpg" align="middle" height=60% width=60% ></a>
+
 
 ## Other Infos
 
