@@ -36,6 +36,8 @@ On AT machines, this port is used by the DMA Controller, then the games need to 
 There is link to Port redirector tools and various info on this Vogons Thread:<br />
 https://www.vogons.org/viewtopic.php?t=54249<br />
 
+Games supporting Tandy : https://www.mobygames.com/attributes/attribute/32/<br />
+
 Software like VGMPlay and Mod Master XT can modify the Tandy port natively.
 
 # CMS/GameBlaster<br />
