@@ -15,7 +15,7 @@ Then, lot of games autodetection fail. For example, Sierra games fail to detect,
 Due to its emulation nature, **Sound does not work if EMM386 is loaded : Use QEMM instead** <br />
 Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it. <br />
 
-To enable the Sound Blaster : PMINIT /sb 1 <\br>
+To enable the Sound Blaster : PMINIT /sb 1 <br />
 Don't use the same Interrupt for the PicoMEM Board and the Sound Blaster: <br />
 Example : Jumper on the board on the IRQ7, Sound Blaster IRQ on 5 <br />
 
