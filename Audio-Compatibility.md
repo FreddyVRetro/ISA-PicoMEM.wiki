@@ -10,14 +10,14 @@ Key:
 
 Sound Blaster to be released on the October/November Firmware
 
-Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.
-Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them....
-Due to its emulation nature, **Sound does not work if EMM386 is loaded : Use QEMM instead**
-Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.
+Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions. <\br>
+Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them.... <\br>
+Due to its emulation nature, **Sound does not work if EMM386 is loaded : Use QEMM instead** <\br>
+Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it. <\br>
 
-To enable the Sound Blaster : PMINIT /sb 1
-Don't use the same Interrupt for the PicoMEM Board and the Sound Blaster:
-Example : Jumper on the board on the IRQ7, Sound Blaster IRQ on 5
+To enable the Sound Blaster : PMINIT /sb 1 <\br>
+Don't use the same Interrupt for the PicoMEM Board and the Sound Blaster: <\br>
+Example : Jumper on the board on the IRQ7, Sound Blaster IRQ on 5 <\br>
 
 
 ## Demos
