@@ -10,6 +10,16 @@ Key:
 
 Sound Blaster to be released on the October/November Firmware
 
+Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.
+Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them....
+Due to its emulation nature, **Sound does not work if EMM386 is loaded : Use QEMM instead**
+Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.
+
+To enable the Sound Blaster : PMINIT /sb 1
+Don't use the same Interrupt for the PicoMEM Board and the Sound Blaster:
+Example : Jumper on the board on the IRQ7, Sound Blaster IRQ on 5
+
+
 ## Demos
 
 | Status | Name | Notes |
@@ -30,12 +40,6 @@ Sound Blaster to be released on the October/November Firmware
 | 🟢 | Mod Master XT | Sound crackling at 13KHz and 44.1KHz, Not working on Slow PC |
 
 ## Games
-
-Test done on a Pentium 75.<br />
-Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions.<br />
-Then, **lot of games autodetection fail.** For example, Sierra games fail to detect, but it is possible to patch them....<br />
-**Due to its emulation nature, Sound Does not work if EMM386 is loaded with Protected mode games.**<br />
-Sometimes, a game fail to init SB and crash the sound, so, other games will fail after it.<br />
 
 | Status | Name | Notes |
 |---|---|---|
@@ -72,8 +76,11 @@ Sometimes, a game fail to init SB and crash the sound, so, other games will fail
 
 # Tandy 3-Voice
 
-Check the Audio section or the Wiki to see how to use the Tandy sound card.
+This audio card is so simple it should work on all the games.
+It has the same limitation as the real Tandy : Use the Port C0h by default that is also used by the PC AT 2nd DMA controller.
+Then, it work only on XT Computers, or the game need to be patched.
+Tandy Audio may not start if a Tandy Video card is not detected.
 
 # CMS/Game Blaster
 
-Should work with all the CMS compatible games
+This audio card is so simple it should work on all the games.
