@@ -138,21 +138,33 @@ You should change " myname's iphone" SSID to something without the '<br />
 The PC needs an IP Address. if you use mTCP, regularly refresh the IP with the DHCP command.<br />
 More globally, check mTCP Web site for more troubleshooting.<br />
 
+## NE2000/Wifi : Improve the signal Quality ?
+
+As the Wifi antenna can be inside the PC Case, the Wifi signal is weak.<br />
+
+A modification is possible, to add an external Antenna : 
+<br />
+**!!! Do it at your own Risk.**<br />
+https://www.tarball.ca/posts/adding-an-external-antenna-to-the-picomem-pi-pico-w/
+
 ## EMS: Why the PicoMEM does not let me enable EMS ?<br />
 
-To work, the EMS needs to have the full memory segment D or E Available. If not, the setup menu will not allow you to enable the EMS.<br />
+To work, the EMS needs to have the full memory segment D or E Available. <br />
+If not, the setup menu will not allow you to enable the EMS.<br />
 You can correct this by moving the PicoMEM BIOS to the segment C (If it is in segment D)
 
 ## Floppy : Can I change a Floppy after DOS Boot ?<br />
 
 Yes, You need first to install the keyboard shortcut interrupt with the PMINIT utility:<br />
 PMINIT /k <br />
-Then, to select an other image, (A: Only) Press Left Ctrl + Shift +F2
+Then, to select an other image, (A: Only) Press Left Ctrl + Shift +F2<br />
+You can also change a floppy in the Floppy drive B: (From the November 2025 Firmware) if you previously added a Floppy image to the B: Drive.<br />
 
 ## Floppy : When I hot swap a disk image, it is not recognized. ?<br />
 
 Hot swap of floppy with different size does not work.<br />
 Ensure that you swap disk with the same size. (Only 1.44MB, 720KB...)<br />
+**This is normally corrected in the November 2025 Firmware.**
 
 ## Floppy : Why the boot on real Floppy Does not work ?<br />
 
