@@ -151,7 +151,14 @@ https://www.tarball.ca/posts/adding-an-external-antenna-to-the-picomem-pi-pico-w
 
 To work, the EMS needs to have the full memory segment D or E Available. <br />
 If not, the setup menu will not allow you to enable the EMS.<br />
-You can correct this by moving the PicoMEM BIOS to the segment C (If it is in segment D)
+You can correct this by moving the PicoMEM BIOS to the segment C (If it is in segment D)<br />
+
+Also, EMS activation is disabled if the PSRAM (The Memory used to emulate EMS) is not enables/Working.<br />
+The EMS is enables/Working it you see "Memory: Ok" displayed by the PicoMEM When it boot.<br />
+
+## EMS: PMEMM Say EMS not detected<br />
+
+In this case, the EMS Port selected in the BIOS Menu is probably in conflict with something else, try to change the Port.<br />
 
 ## Floppy : Can I change a Floppy after DOS Boot ?<br />
 
