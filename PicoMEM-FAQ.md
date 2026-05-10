@@ -74,8 +74,7 @@ If there is no RAM failure with the MicroSD removed, your MicroSD may be damaged
 To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.<br />
 Then USB Host and USB Mouse need to be enabled in the Advanced BIOS Menu.<br />
 You must use the PMMOUSE Driver to initialize the USB Mouse.<br />
-Mouse may not work under Windows 3 and above, as it use 16Bit Interrupt code.
-Development of driver is needed for 386+ OS.
+Mouse Does not work under Windows, it is for DOS Only.
 
 ## USB Mouse : Why there is no port and IRQ Settings ?
 
