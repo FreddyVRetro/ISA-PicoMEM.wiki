@@ -32,7 +32,7 @@ https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/t
 **List of Hardware Interrupts**<br />
 https://en.wikipedia.org/wiki/Interrupt_request
 
-**Notice about the Interrupts:**
+##PicoMEM 1 & 2 Interrupts:## 
 
 To help with the PicoMEM configuration, it is important to know that the PicoMEM 1 can use only one Hardware interrupt.<br />
 Then, **on the PicoMEM 1, you must add only one Interrupt Jumper**.
