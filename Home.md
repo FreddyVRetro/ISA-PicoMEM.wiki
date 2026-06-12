@@ -14,7 +14,7 @@ https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
 
 Details about the configuration file (To configure BIOS the Base Address) is also in the above link.
 
-## To Check first : I/O, Memory and Interrupt conflicts
+## I/O, Memory and Interrupt conflicts
 
 As the PicoMEM can emulate lot of devices, the probability of ressource conflict is High.
 If something does not work (The PC does not boot) it is recommended to disable all the PicoMEM devices emulation and re enable one by one to find the one in conflict.
@@ -32,7 +32,7 @@ https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/t
 **List of Hardware Interrupts**<br />
 https://en.wikipedia.org/wiki/Interrupt_request
 
-##PicoMEM 1 & 2 Interrupts:## 
+## PicoMEM 1 & 2 Interrupts:
 
 To help with the PicoMEM configuration, it is important to know that the PicoMEM 1 can use only one Hardware interrupt.<br />
 Then, **on the PicoMEM 1, you must add only one Interrupt Jumper**.
