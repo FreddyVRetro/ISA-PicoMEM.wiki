@@ -19,7 +19,6 @@ Details about the configuration file (To configure BIOS the Base Address) is als
 As the PicoMEM can emulate lot of devices, the probability of ressource conflict is High.
 If something does not work (The PC does not boot) it is recommended to disable all the PicoMEM devices emulation and re enable one by one to find the one in conflict.
 
-
 **Even with everything disabled, the PicoMEM use:**<br />
 The **IO Port 2A0-2A3** (That can be used by RTC, sound card)<br />
 **One Hardware Interrupt** configured via a "Jumper" on the board.<br />
@@ -33,13 +32,13 @@ https://[bochs.sourceforge.io/techspec/PORTS.LST](https://bochs.sourceforge.io/t
 **List of Hardware Interrupts**<br />
 https://en.wikipedia.org/wiki/Interrupt_request
 
-## To do list / Best to have ##
+**Notice about the Interrupts:**
 
-- RTC (Real time Clock)
-- .ISO files support (And Boot)
-- Debug modes with SDCard text file log (PC debug and PicoMEM debug)
-- More sound cards
-- MIDI
-- More Floppy disk image formats
-- ISA resources "spy"
-- Serial port emulation for Mouse and Serial to USB or serial pin
+To help with the PicoMEM configuration, it is important to know that the PicoMEM 1 can use only one Hardware interrupt.<br />
+Then, **on the PicoMEM 1, you must add only one Interrupt Jumper**.
+This interrupt is redirected to the PicoMEM BIOS that can start any other IRQ.<br />
+When you put the Jumper on the IRQ 7 and Configure the IRQ 3 for the network card, the IRQ 3 is launched by the PicoMEM BIOS, via the IRQ7.<br />
+The PicoMEM IRQ is needed if you want multiple interrupt (IRQ3 for NE2000, IRQ5 for Sound Blaster) and it is also used by the PicoMEM Mouse.<br />
+
+The **PicoMEM 2 can use every hardware IRSQ independently** : You can add a jumper to the IRQ3, IRQ5, IRQ7.<br />
+The PicoMEM 2 will use the highest IRQ for its usage and others can be used for audio/network emulation.<br />
