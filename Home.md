@@ -40,5 +40,5 @@ This interrupt is redirected to the PicoMEM BIOS that can start any other IRQ.<b
 When you put the Jumper on the IRQ 7 and Configure the IRQ 3 for the network card, the IRQ 3 is launched by the PicoMEM BIOS, via the IRQ7.<br />
 The PicoMEM IRQ is needed if you want multiple interrupt (IRQ3 for NE2000, IRQ5 for Sound Blaster) and it is also used by the PicoMEM Mouse.<br />
 
-The **PicoMEM 2 can use every hardware IRSQ independently** : You can add a jumper to the IRQ3, IRQ5, IRQ7.<br />
+The **PicoMEM 2 can use every hardware IRQ independently** : You can add a jumper to the IRQ 3,5,6 and 7.<br />
 The PicoMEM 2 will use the highest IRQ for its usage and others can be used for audio/network emulation.<br />
