@@ -18,6 +18,7 @@ This parameter may not work in some machines, as the BIOS is not totally initial
 If you have a **Tandy 1000 SX, EX, HX, RL, TL** you must add TANDY in the Configuration file.<br />
 To add RAM, add 128, 256 or 384 after TANDY (Added RAM size in Kb)<br />
 **Warning :** Due to the "Slow" nature of the emulated RAM > 128Kb, it is recommended to not add more than 256Kb.<br />
+256KB is possible on the PicoMEM 2.<br />
 
 **OLED x** Change the I2C OLED model on the left QwiiC/Front panel header *PicoMEM 2 ONLY*<br />
 1 : SSD1306 128*32 (Default)<br />
