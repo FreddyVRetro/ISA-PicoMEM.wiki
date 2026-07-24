@@ -61,10 +61,15 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
 
-**Important :** The PicoMEM will set the correct floppy geometry based on the files size.<br />
-Hard Disk Geometry will be set as **H:16, S:63, C:x** <br />
+**Important :** The PicoMEM set the correct floppy geometry based on the files size.<br />
+But Hard Disk Geometry will be set as **H:16, S:63, C:x** by default<br />
 Then, **Image of disk with different Sector or Head count will not work !** (Small Compact Flash Image)<br />
 Images with the same number of Sector per Cylinder may be able to Boot but will not work.<br />
+
+**New:** Since november 2025 firmware, you can specify the disk geometry in a text file.<br />
+The file must have the same name as the image and the extention ".chs"<br />
+then, enter the geometry liek this :<br />
+c,h,s > Example 100,16,31 : 100 cylinders, 16 heads, 31 sectors.<br />
 
 **Warning :** The files name (excluding .img) **must not be longer that 13 Character**.<br />
               You can select up to 63 FDD or HDD image, support for Sub directory is planned.
@@ -79,6 +84,8 @@ The PicoMEM will clean the first Mb of the image and add a default MBR sector.<b
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_AUDIO.jpg" align="middle" height=60% width=60% ></a>
 
+You can enable/configure some sound card emulation via this menu.<br />
+**WARNING** More recent audio emulation like SB, GUS, General MIDI can only be enabled via pminit<br />
 
 ## Menu "Other" (Wifi/Diverse)
 
