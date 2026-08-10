@@ -85,9 +85,11 @@ PREBOOT<br />
 
 The PPC604/512 may work or not depending on the expantion slot board used.<br />
 
-Somebody recntly solved Boot issue by changing one capacitor on the ISA extention Board. <br />
+Somebody recently solved Boot issue by changing one capacitor on the ISA extention Board. <br />
 IF it can help someone else, here is the link: <br />
 https://github.com/FreddyVRetro/ISA-PicoMEM/issues/53 <br />
+
+**PicoMEM 2** : Board boot is resolved. (Power supply circuit is different)
 
 # Toshiba T3100e / T3200e
 
