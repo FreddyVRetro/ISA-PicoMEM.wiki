@@ -43,6 +43,14 @@ Enable the option "Exclude Video RAM* in the RAM emulation menu.
 - **EMS and PSRAM emulated RAM** Does not work.<br />
 - As the ISA timings are not standard in this mode, it is not guaranteed to work on all the Book8088.
 
+**PicoMEM 2:**<br />
+**EMS and PSRAM emulated RAM** are working even at 8MHz<br />
+
+# Schneider Euro PC 1
+
+The PicoMEM 1.14 may need to use the Fast RAM (_FR) Firmware and EMS Does not work.<br />
+PicoMEM 2 : Fast RAM no more needed, and EMS is working.<br />
+
 # Commodore PC10 / PC20
 
 The PicoMEM is tested successfully on my Commodore PC10-2.<br />
@@ -102,3 +110,9 @@ a New BIOS developped by "Cloudschatze" solve the issue : <br />
 
 https://forum.vcfed.org/index.php?threads/picomem-project-pi-pico-on-an-isa-board.1241199/page-17#post-1424729<br />
 https://forum.vcfed.org/index.php?threads/tandy-1000-rlx-and-rsx-bios-modifications.1246429/
+
+# Compaq Portable III
+
+PicoMEM 1.14 : Won't show the SETUP with network and mouse adaptor<br />
+This issue is maybe due to the network adapter having a ROM, that redirect the BOOT strap.<br />
+https://github.com/FreddyVRetro/ISA-PicoMEM/issues/144<br />
