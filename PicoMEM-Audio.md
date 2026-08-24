@@ -1,28 +1,55 @@
-# Install the DAC
+# Introduction
 
-The PicoMEM can now produce Audio via an I2S DAC.<br />
-
-The DAC used is the **GY-PCM5102** DAC, you can get it from various vendors like Amazon, Aliexpress...<br />
-
-The DAC should be soldered on the Spare / I2S DAC Connector.<br /> 
-! The pin name does not match the names on the module, it is normal.
-
-**Before soldering the DAC, be sure that it is configured correctly**:<br />
-Check the solders jumpers (1 to 4) on the bottom of the board.<br />
-
-More details / Photo on the PicoGUS Wiki :<br />
-https://github.com/polpo/picogus/wiki/Building-your-PicoGUS#assembly-order<br />
-
-**PicoMEM 1.2A** board integrate the DAC, so, of course, no need to add it :) <br />
-
-**Sound cards emulated:**<br />
+**Sound cards emulated (PicoMEM 1.X):**<br />
 - Adlib (OPL2) using the emu8950 code : https://github.com/digital-sound-antiques/emu8950<br />
 - CMS / Game Blaster / Dual SAA1099<br />
 - Tandy / SN76489<br />
 - Mindscape Music Board / Dual AY-3-8910
+- Covox 
 
-**Future:**<br />
-More Audio devices may be added in the future.
+**PicoMEM 2.x:**
+- "Adlib" is OPL3
+- General MIDI (Using TinySoundFont)
+- Gravis UltraSound
+
+# Gravis UltraSound
+
+**For the PicoMEM 2.x ONLY**
+
+## Install the GUS Driver
+
+Multiple games or application require Gravis Drivers/Patch (sounds) to work.<br />
+Then, you need to Dowload the [GUS Drivers](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/drivers/ultrasnd.zip)<br />
+
+Copy the files there in the Disk image or PC Disk : `C:\ULTRASND`
+
+**Don't run the SETUP program**, you need to configure manually the GUS variables:
+
+## Configure the GUS
+
+The Gravis UltraSound needs 2 environment variable to be defined.<br />
+The `ULTRASND` one is needed for PMINIT automatic configuration and also for GUS detection by games.<br />
+Add this line in the `AUTOEXEC.BAT`:<br />
+
+`SET ULTRASND=x,y,y,z,z`
+
+`x` is the **GUS base port**, it can be set to 220, 230, 240, 250, 260 The recommended value is 240. (With SB at 220)<br />
+`y` is the **DMA number**, it need to be placed on the SAME DMA where the Jumper are placed on the PicoMEM.<br />
+`z` is the **IRQ number**, it can be 3 or 7 and a Jumper MUST be placed on this interrupt.<br />
+**Warning :** For the moment, as the PicoMEM Interrupt is automatically configured to the Highest IRQ, IRQ 7 is not usable.<br />
+
+`SET ULTRASND=240,1,1,5,5`<br />
+
+The ULTRADIR is needed for Games to find the drivers and samples (Patch) location.<br />
+
+`SET ULTRADIR=C:\ULTRASND`<br />
+
+## Start the GUS with PMINIT
+
+ULTRINIT.EXE may not work and is not needed for the PicoMEM.<br />
+PMINIT will start the GUS emulation and it will use the ULTRASND variable parameters.<br />
+<br />
+Add `PMINIT /GUS 1` in the AUTOEXEC.BAT or run it when you need the GUS emulation.
 
 # Tandy (SN76489)
 
@@ -71,3 +98,20 @@ Then, when a game load data while having music playing, the sound may start to c
 To avoid this, Audio is calculated in advance so that the sound does not cut during short disk access. (few sectors) 
 
 **New (May 2024 Firmware):** Audio mix is forced after every Disk access, then, reduce these audio STOP.<br />
+
+# Install the DAC (For PicoMEM < 2.0)
+
+The PicoMEM can now produce Audio via an I2S DAC.<br />
+
+The DAC used is the **GY-PCM5102** DAC, you can get it from various vendors like Amazon, Aliexpress...<br />
+
+The DAC should be soldered on the Spare / I2S DAC Connector.<br /> 
+! The pin name does not match the names on the module, it is normal.
+
+**Before soldering the DAC, be sure that it is configured correctly**:<br />
+Check the solders jumpers (1 to 4) on the bottom of the board.<br />
+
+More details / Photo on the PicoGUS Wiki :<br />
+https://github.com/polpo/picogus/wiki/Building-your-PicoGUS#assembly-order<br />
+
+**PicoMEM 1.2A** board integrate the DAC, so, of course, no need to add it :) <br />
