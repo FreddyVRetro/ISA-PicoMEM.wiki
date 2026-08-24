@@ -19,7 +19,7 @@
 ## Install the GUS Driver
 
 Multiple games or application require Gravis Drivers/Patch (sounds) to work.<br />
-Then, you need to Dowload the [GUS Drivers](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/drivers/ultrasnd.zip)<br />
+Then, you need to Dowload the [GUS Drivers](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/drivers/)<br />
 
 Copy the files there in the Disk image or PC Disk : `C:\ULTRASND`
 
