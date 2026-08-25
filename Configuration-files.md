@@ -21,9 +21,9 @@ To add RAM, add 128, 256 or 384 after TANDY (Added RAM size in Kb)<br />
 256KB is possible on the PicoMEM 2.<br />
 
 **OLED x** Change the I2C OLED model on the left QwiiC/Front panel header *PicoMEM 2 ONLY*<br />
-1 : SSD1306 128*32 (Default)<br />
-2 : SSD1306 128*64<br />
-3 : SH1106  132*64<br />
+1 : SSD1306 128x32 (Default)<br />
+2 : SSD1306 128x64<br />
+3 : SH1106  132x64<br />
 
  The config.txt is supported from the may 28 firmware version.
 
