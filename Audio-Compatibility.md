@@ -1,4 +1,4 @@
-Want to add a compatibility report to this list? Please [open an issue](https://github.com/polpo/picogus/issues/new).
+Want to add a compatibility report to this list? Please [open an issue](https://github.com/FreddyVRetro/ISA-PicoMEM/issues/new).
 
 Key:
 🟢 - Perfect
