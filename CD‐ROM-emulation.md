@@ -39,7 +39,7 @@ Multiple CD driver can be load, then the DOS driver can use all of them and moun
 
 **CDMKE** is a driver provided by Creative Labs to use Panasonic CD reader.
 
-Add this line in the CONFIG.SYS:
+Add this line in the CONFIG.SYS:<br />
 `DEVICE=CDMKE.SYS /P:250 /Q`
 
 This will create a storage device named `MSCD000` by default, using the port 250.
@@ -55,7 +55,7 @@ Add this line in the CONFIG.SYS:
 
 **MSCDEX** is the DOS CD-ROM/DVD-ROM redirector driver, it is provided by default in DOS.
 
-Add this command line in your AUTOEXEC.BAT:
+Add this command line in your AUTOEXEC.BAT:<br />
 `MSCDEX /D:MSCD000`
 
 Detailed MSCDEX parameters can be found here: https://www.computerhope.com/mscdex.htm<br />
@@ -64,7 +64,7 @@ Detailed MSCDEX parameters can be found here: https://www.computerhope.com/mscde
 **SHSUCDX** can also be used instead of **MSCDEX**, it can mount up to 10 Drives and use less memory.<br />
 Download from [here](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/html/en/base/shsucdx/20250410.1/index.html)
 
-It is used the same way, adding this line in autoexec.bat:
+It is used the same way, adding this line in autoexec.bat:<br />
 `SHSUCDX /D:MSCD001`
 
 It can be used for 386 or more, the Driver `SHCDHD86` also exist for 8086/286.
