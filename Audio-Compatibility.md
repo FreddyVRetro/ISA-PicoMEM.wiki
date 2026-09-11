@@ -18,7 +18,7 @@ PicoMEM 2 SB emulation limitations:<br />
 - Direct DAC mode is also not supported
 
 
-**Picomem 1**: Sound Blaster available since November 2025.
+**PicoMEM 1**: Sound Blaster available since November 2025.
 
 Sound Blaster is done via DMA emulation. This require to use one interrupt to do 2 actions. <br />
 Then, lot of games autodetection fail. For example, Sierra games fail to detect, but it is possible to patch them. <br />
