@@ -62,7 +62,7 @@ Detailed MSCDEX parameters can be found here: https://www.computerhope.com/mscde
 
 
 **SHSUCDX** can also be used instead of **MSCDEX**, it can mount up to 10 Drives and use less memory.<br />
-Download from [here]https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/html/en/base/shsucdx/20250410.1/index.html
+Download from [here](https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/html/en/base/shsucdx/20250410.1/index.html)
 
 It is used the same way, adding this line in autoexec.bat:
 `SHSUCDX /D:MSCD001`
