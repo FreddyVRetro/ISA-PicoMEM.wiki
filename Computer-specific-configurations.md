@@ -105,6 +105,8 @@ https://github.com/FreddyVRetro/ISA-PicoMEM/wiki/Configuration-files#configtxt
 Tandy 1000 ROM Address can be a little tricky, for Tandy TL, a working location is D800.<br />
 C000 or C800 work for Tandy 1000 HX (then probably SX)
 
+**WARNING**: Don't use the PREBOOT option in the config.txt.
+
 # TANDY 1000 RLX / RSX HD
 
 It seems that some of these Tandy 1000 can't work with XTIDE and PicoMEM.<br />
