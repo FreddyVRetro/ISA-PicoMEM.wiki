@@ -91,7 +91,7 @@ You can enable/configure some sound card emulation via this menu.<br />
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER2.jpg" align="middle" height=60% width=60% ></a>
 
-- _**NE2000**_  <br />
+### NE2000<br />
 
   **Base Port** : Disable or select the Base Port.<br />
 Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock and XT HDD can also use these ports.<br />
@@ -107,7 +107,7 @@ It is highly recommended to have your wifi Access point close to the PC.<br />
 
 A packet Driver (pm2000.exe) is needed under DOS, see the drivers section for more infos.
 
-- _**USB Joystick**_  <br />
+### USB Joystick<br />
 
 Select On to enable Joystick emulation via an USB Joystick.<br />
 Supported Joystick : 
@@ -115,7 +115,23 @@ Supported Joystick :
 - PS3
 - XInput (Windows Standard Joystick)
 
+PicoMEM 2 add much more Joystick support :
+PS4, PS5, Switch, DirectInput, Generic...
+
 **WARNING** : Will not work if a Joystick card is present or Joystick port present on a Sound Card. (Need to disable it)
+(Example : Synclair PC200, Tandy 1000 EX/HX)
+
+### Real Time Clock<br />
+
+The PicoMEM can emulate the MM58167AN Real Time Clock Chip.<br />
+When enabled, the RTC is emulated on the Port 2C0. 
+
+It is the RTC used in the SixPackPlus V1 Board.<br />
+On the PicoMEM 1, the date/time is cleared when the PicoMEM is turned off, you can keep the time if the 'PicoMEM is powered via USB.<br />
+On the PicoMEM 2, the Clock is saved by a battery.<br />
+
+On the PicoMEM 2 (Firmware after June 2026), you can directly add the GLaTICK ROM emulation for a direct BIOS/DOS time support.
+You can dowload the GLaTICK BIOS here : https://github.com/640-KB/GLaTICK/releases
 
 ## Tools Menu
 
