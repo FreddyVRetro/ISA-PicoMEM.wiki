@@ -1,7 +1,7 @@
 # CONFIG.TXT
 
 
-This file contains parameters that will override the PICOMEM.CFG (BIOS) settings
+This file contains parameters that will override the PICOMEM.CFG (BIOS) settings.<br />
 
 **Parameters list :**<br />
 
@@ -31,10 +31,9 @@ To add RAM, add 128, 256 or 384 after TANDY (Added RAM size in Kb)<br />
 This fonctionality is available from the October 2026 Firmware.<br />
 It can be used for example to add GLATick for full support of the Real Time Clock under DOS or XTIDE BIOS.<br />
 You can add multiple ROM file, and it is recommended to add them after the PicoMEM BIOS, to be sure they are present when the PicoMEM board is completely initialized.<br />
-The ROM files shoudl be placed in a folder named "ROM"<br />
+The ROM files should be placed in a folder named "ROM"<br />
 
-
- The config.txt is supported from the may 28 firmware version.
+The config.txt is supported from the may 28 firmware version.
 
 # WIFI.TXT
 
