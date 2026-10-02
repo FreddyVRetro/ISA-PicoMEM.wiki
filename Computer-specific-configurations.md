@@ -2,7 +2,7 @@
 
 **!! Use the PicoMEM with an existing HDD was tested on few machines, this may not work yet.**
 
-### With a Legacy HDD (XTA, Filecard, IDE):<br />
+### With a Legacy HDD (XTA, Filecard, IDE)<br />
 When an existing Legacy HDD is present, it will be put as HDD0.<br />
 If you want to add a PicoMEM disk image, place it as HDD1.<br />
 In the recent firmware, you can replace HDD0 with an image, but the existing disk will no more be accessible.
@@ -11,7 +11,7 @@ In the recent firmware, you can replace HDD0 with an image, but the existing dis
 The PicoMEM Will boot only on the HDD0 and HDD0 is always the existing disk. <br />
 Then, if the computer disk is not bootable, it is not possible to Boot the machine on a disk.<br />
 
-### With an XTIDE:<br />
+### With an XTIDE<br />
 You need to place the XTIDE BIOS (ROM Address) Before the PicoMEM BIOS.<br />
 Then, it is recommended to place the XTIDE at C800 and the PicoMEM at D000.<br />
 You can only Boot on the PicoMEM Disk as the XTIDE will place its Disk after the PicoMEM ones.<br />
@@ -21,9 +21,11 @@ You can only Boot on the PicoMEM Disk as the XTIDE will place its Disk after the
 
 If XTIDE or MFM / SCSI BIOS start after PicoMEM one, **add PREBOOT** in the config.txt file.
 
-### Other important point: 
+### XT Computers HDD 
 
-XT Hard drive often use the DMA. It is then not possible to use the PicoMEM with these disk and emulated RAM in this case.
+XT Hard drive often use the DMA and IRQ5:<br />
+Then, be carefull when you select the IRQ for the PicoMEM<br />
+DMA Will not work if the PicoMEM is not a PicoMEM 2<br />
 
 # Book8088
 
