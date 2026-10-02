@@ -32,7 +32,7 @@ ElTorito interface is always active, then CD Boot and `ELTORITO.SYS` can work ev
 [Vincent Besson](https://github.com/vibr77) added the support of CD Boot via the add of [El Torito](https://cdfs.com/cdfs-glos-el-torito.html) BIOS extension.<br />
 It is then possible to boot from Windows 95 install CD for example by pressing "C" during the Boot.<br />
 
-# DOS Driver / install
+# DOS Drivers / install
 
 The PicoMEM will use the default 250 base address.
 
