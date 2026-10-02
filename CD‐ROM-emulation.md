@@ -11,7 +11,7 @@ In El Torito mode, the PicoMEM transfer the data via the Shared RAM, for faster 
 It support both ISO and CUE/BIN files.<br />
 CD ROM emulation does require only I/O port, no DMA or Interrupt is needed.
 
-# CD Images
+## CD Images
 
 CD images needs to be stored under the "CDROM" folder in the MicroSD.<br />
 
@@ -19,6 +19,13 @@ Like the HDD images, the files names are limitted to 13 characters.<br />
 .ISO and ,CUE files needs to be renamed if they are too long, but .BIN files must remain unchanged.<br />
 
 CD image can be selected from the BIOS SETUP menu, or the OLED Front Panel.
+
+## Enable the MKE CD interface
+
+The MKE interface needs to be enabled in the BIOS Setup page, Disk sub menu.<br />
+You can select its base port : `0x250` or `0x260`<br />
+
+ElTorito interface is always active, then CD Boot and `ELTORITO.SYS` can work even if the MKE interface is disabled.<br />
 
 # Boot from CD
 
@@ -35,9 +42,11 @@ Then CD Filesystem driver in autoexec.BAT<br />
 
 Multiple CD driver can be load, then the DOS driver can use all of them and mount them on different drives.
 
-## CD DRIVER ##
+## DOS CD DRIVERS ##
 
-**CDMKE** is a driver provided by Creative Labs to use Panasonic CD reader.
+**CDMKE** is a driver provided by Creative Labs to use a Panasonic CD reader.
+
+The driver si available [here](https://picog.us/drivers/cdmke.zip) (PicoGUS Site)<br />
 
 Add this line in the CONFIG.SYS:<br />
 `DEVICE=CDMKE.SYS /P:250 /Q`
