@@ -130,21 +130,22 @@ It is the RTC used in the SixPackPlus V1 Board.<br />
 On the PicoMEM 1, the date/time is cleared when the PicoMEM is turned off, you can keep the time if the 'PicoMEM is powered via USB.<br />
 On the PicoMEM 2, the Clock is saved by a battery.<br />
 
-On the PicoMEM 2 (Firmware after June 2026), you can directly add the GLaTICK ROM emulation for a direct BIOS/DOS time support.
-You can dowload the GLaTICK BIOS here : https://github.com/640-KB/GLaTICK/releases
+On the PicoMEM 2 (Firmware after June 2026), you can directly add the GLaTICK ROM emulation for a direct BIOS/DOS time support.<br />
+You can dowload the GLaTICK BIOS here : https://github.com/640-KB/GLaTICK/releases<br />
+Take the first ROM image : MM58167, RP5C15<br />
+
+config.txt can then look like this : <br />
+`BIOS C800`<br />
+`ROM CE00 GLaTICK_0.8.8_NS_RP.ROM`
 
 ## Tools Menu
 
 <a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_TOOLS.jpg" align="middle" height=60% width=60% ></a>
 
-
 ## Other Infos
 
 The PicoMEM BIOS Still contains some menu/Item not Active :<br />
 REMOVED in the latest firmware revision.
-
-Memory:<br />
-- ROM Files not implemented yet.
 
 Advanced:<br />
 - SD Speed and PSRAM Speed are not active, they will allow to adjust the respective devices clock frequency to adapt to different components.
