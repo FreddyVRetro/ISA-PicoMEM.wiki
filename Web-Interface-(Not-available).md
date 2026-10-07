@@ -6,7 +6,8 @@ and select floppy or CD-ROM images from a browser on your local network.
 
 The Web interface is currently available only for PicoMEM 2 and has not
 been published yet. You need development firmware with the Web server
-enabled. For custom firmware builds, `PICOMEM_PM_SERVER` must be `ON`.
+enabled.
+For custom firmware builds, `PICOMEM_PM_SERVER` must be `ON`.
 
 1. Configure PicoMEM's Wi-Fi connection. Create `wifi.txt` in the root of
    the microSD card, with your network name on the first line and password
@@ -72,8 +73,8 @@ The **Configuration editor (config.txt)** lets you edit the text file:
 - **Save Config** writes the edited text to `config.txt`. Power off and on
   to apply the changes.
 
-The editor supports files up to 2048 bytes. It is unavailable while SPI
-PSRAM is being used to emulate memory.
+The editor supports files up to 2048 bytes.
+It is unavailable while SPI PSRAM is being used to emulate memory.
 
 ### Audio
 
@@ -108,7 +109,7 @@ Use the page controls to:
 4. Click **Select** beside an image to mount it immediately.
 5. Click **Eject** to remove the selected drive's image.
 
-Use short, 8.3-compatible image and folder names. Entries marked
+Use short, 13.3 image and folder names. Entries marked
 **Name too long** cannot be selected.
 
 Selections apply immediately. Click **Save** to keep the current
