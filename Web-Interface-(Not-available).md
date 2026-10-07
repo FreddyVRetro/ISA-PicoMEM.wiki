@@ -1,4 +1,3 @@
-# Web Interface (Not available)
 
 The Web interface lets you view PicoMEM status, edit its text configuration,
 and select floppy or CD-ROM images from a browser on your local network.
