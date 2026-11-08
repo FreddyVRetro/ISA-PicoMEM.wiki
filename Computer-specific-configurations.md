@@ -109,6 +109,15 @@ C000 or C800 work for Tandy 1000 HX (then probably SX)
 
 **WARNING**: Don't use the PREBOOT option in the config.txt.
 
+**Tandy 1000 EX/HX**
+
+They have no DMA Controller, except if you add a RAM Card. Then, Sound Blaster is not possible.<br />
+If you need Adlib, enable Adlib only, not SB.<br />
+
+IRQ: **Only the Hardware IRQ3** is wired, Don't place a jumper on the other IRQ.<br />
+If you can anyway configure the PicoMEM on IRQ5, as this IRQ is controlled by the Video controller and is called regularly.<br />
+Also, remove the Jumpers on DMA.
+
 # TANDY 1000 RLX / RSX HD
 
 It seems that some of these Tandy 1000 can't work with XTIDE and PicoMEM.<br />
