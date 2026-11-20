@@ -12,7 +12,7 @@
 - General MIDI (Using TinySoundFont)
 - Gravis UltraSound
 
-**Sound Blaster:**
+# Sound Blaster:
 - PicoMEM 1 uses emulated DMA, because that board does not have hardware DMA support. This reduces compatibility with some Sound Blaster software.
 - PicoMEM 2 uses hardware DMA.
 
