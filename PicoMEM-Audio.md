@@ -12,6 +12,14 @@
 - General MIDI (Using TinySoundFont)
 - Gravis UltraSound
 
+**Sound Blaster:**
+- PicoMEM 1 uses emulated DMA, because that board does not have hardware DMA support. This reduces compatibility with some Sound Blaster software.
+- PicoMEM 2 uses hardware DMA.
+
+Set `BLASTER` and run `PMINIT /SB 1` to enable and configure the Sound Blaster. Set `ULTRASND` and run `PMINIT /GUS 1` to enable and configure the Gravis UltraSound on PicoMEM 2.
+
+General MIDI will be included in released PicoMEM 2 firmware. It will be rendered with TinySoundFont; the matching PMINIT option can enable or disable it.
+
 # Gravis UltraSound
 
 **For the PicoMEM 2.x ONLY**
@@ -50,6 +58,8 @@ ULTRINIT.EXE may not work and is not needed for the PicoMEM.<br />
 PMINIT will start the GUS emulation and it will use the ULTRASND variable parameters.<br />
 <br />
 Add `PMINIT /GUS 1` in the AUTOEXEC.BAT or run it when you need the GUS emulation.
+
+PicoMEM 2 uses hardware DMA for GUS, subject to the DMA and IRQ jumper configuration selected in `ULTRASND`.
 
 # Tandy (SN76489)
 

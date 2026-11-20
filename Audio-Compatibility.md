@@ -13,7 +13,7 @@ Key:
 The PicoMEM 2 emulate a Sound Blaster 2.0 with an OPL3.<br />
 
 PicoMEM 2 SB emulation limitations:<br />
-- Only the IRQ 3 and % can be used (Not the IRQ7) as the PicoMEM will reserve the highest IRQ number detected for itself.<br />
+- Avoid the PicoMEM's own IRQ; the card normally reserves the highest detected hardware IRQ for itself.<br />
 - Does not support ADPCM (Duke numem 2 sound effect)<br />
 - Direct DAC mode is also not supported
 

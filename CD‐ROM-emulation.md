@@ -1,6 +1,6 @@
 # Introduction
 
-The PicoMEM 2 will add emulated CD-ROM and CD Audio in the Next firmware revision.
+The PicoMEM 2 has emulated CD-ROM and CD Audio. These features are not available on PicoMEM 1.
 
 It is based on the [yyzkevin](https://github.com/yyzkevin) [Panasonic/MKE](https://en.wikipedia.org/wiki/Panasonic_CD_interface) emulation added in the [Picogus](https://github.com/polpo/picogus/wiki/CD-ROM-Emulation)<br />
 

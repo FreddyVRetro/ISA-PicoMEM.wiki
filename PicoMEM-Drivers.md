@@ -10,14 +10,34 @@ PMINIT /k
 /adlib x - Enable/Disable the Adlib output (0:Off 1:On)<br />
 /cms x - Enable/Disable the CMS output (0:Off 1:220 x:Port)<br />
 /tdy x - Enable/Disable the Tandy output (0:Off 1:2C0 x:Port)<br />
-/mmb x - Enable/Disable the Tandy output (0:Off 1:300 x:Port)<br />
+/mmb x - Enable/Disable the Mindscape Music Board (0:Off 1:300 x:Port)<br />
 /j x - Enable/Disable the Joystick (0:Off 1:On)<br />
+/sb x - Enable/Disable Sound Blaster (0:Off 1:On). PMINIT reads the `BLASTER` environment variable to configure the port, IRQ and DMA.<br />
+/gus x - Enable/Disable Gravis UltraSound on PicoMEM 2 (0:Off 1:On). PMINIT reads the `ULTRASND` environment variable to configure the port, IRQ and DMA.<br />
+/mpu x - Enable/Disable General MIDI on PicoMEM 2 (0:Off 1:On).<br />
 /diag - Start in Diagnostic Mode<br />
+
+Example:
+```
+SET BLASTER=A220 I5 D1 T3
+PMINIT /SB 1
+```
+
+For GUS:
+```
+SET ULTRASND=240,1,1,5,5
+SET ULTRADIR=C:\ULTRASND
+PMINIT /GUS 1
+```
+
+PMINIT starts the selected audio device even if audio output was disabled in the BIOS Setup.
 
 ## PMMOUSE : Mouse Driver
 
 PMMOUSE is the PicoMEM Mouse driver, it is a modified version of CTMouse.
 There is no need to enter any port and IRQ, everything is detected automatically.
+
+The PicoMEM mouse is for DOS and does not work in Windows of any version.
 
 ## PMEMM : EMS Driver
 
@@ -71,5 +91,7 @@ ASTCLOCK can set the DOS date to the PicoMEM time and can update it if kept resi
 
 Usage : ASTCLOCK /R  (/R for resident)<br />
 
-**WARNING :** The PicoMEM RTC initially set the date to May 22 2025 and stay saved only if th ePicoMEM is kept powered on, via the USB port.<br />
+**WARNING :** The PicoMEM 1 RTC initially sets the date to May 22, 2025 and retains it only while the PicoMEM remains powered, for example via USB. PicoMEM 2 has a battery-backed clock.<br />
 Time is saved after a PC soft reboot.<br />
+
+On PicoMEM 1 and PicoMEM 2 firmware that supports option ROM files, GLaTICK can replace ASTCLOCK. Configure GLaTICK as a ROM file in `CONFIG.TXT`, enable the RTC in the BIOS Setup, and do not load ASTCLOCK at the same time.<br />

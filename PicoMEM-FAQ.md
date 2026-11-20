@@ -74,7 +74,7 @@ If there is no RAM failure with the MicroSD removed, your MicroSD may be damaged
 To use an USB Mouse, you can use an USB OTG Adapter or an OTG Hub.<br />
 Then USB Host and USB Mouse need to be enabled in the Advanced BIOS Menu.<br />
 You must use the PMMOUSE Driver to initialize the USB Mouse.<br />
-Mouse Does not work under Windows, it is for DOS Only.
+The mouse is for DOS only. It does not work in any Windows version.
 
 ## USB Mouse : Why there is no port and IRQ Settings ?
 
@@ -165,6 +165,12 @@ Yes, You need first to install the keyboard shortcut interrupt with the PMINIT u
 PMINIT /k <br />
 Then, to select an other image, (A: Only) Press Left Ctrl + Shift +F2<br />
 You can also change a floppy in the Floppy drive B: (From the November 2025 Firmware) if you previously added a Floppy image to the B: Drive.<br />
+
+## Windows 95 : Which PicoMEM devices work ?<br />
+
+Windows 95 Sound Blaster support has been tested. Add `SET BLASTER=...` and run `PMINIT /SB 1` in `AUTOEXEC.BAT` before Windows starts, and configure the Windows Sound Blaster driver to use the same port, IRQ and DMA.<br />
+
+NE2000 support is expected to work under Windows 95, but it has not been tested. The PicoMEM mouse does not work in Windows 95 or in any other Windows version.<br />
 
 ## Floppy : When I hot swap a disk image, it is not recognized. ?<br />
 

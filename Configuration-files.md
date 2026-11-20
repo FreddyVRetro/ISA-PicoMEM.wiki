@@ -33,6 +33,8 @@ It can be used for example to add GLATick for full support of the Real Time Cloc
 You can add multiple ROM file, and it is recommended to add them after the PicoMEM BIOS, to be sure they are present when the PicoMEM board is completely initialized.<br />
 The ROM files should be placed in a folder named "ROM"<br />
 
+ROM emulation is supported on both PicoMEM 1 and PicoMEM 2. GLaTICK can replace ASTCLOCK when it is configured as an option ROM and the PicoMEM RTC is enabled. Do not run ASTCLOCK when GLaTICK is being used.<br />
+
 The config.txt is supported from the may 28 firmware version.
 
 # WIFI.TXT

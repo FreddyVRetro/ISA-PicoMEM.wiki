@@ -4,11 +4,34 @@ The PicoMEM has an internal BIOS Setup allowing to configure the board completel
 However, part of the settings, the one needing to be configured at the PC Start can be configured with a text file named "config.txt" <br />
 ROM Base Port, Setup menu startup time, IRQ...
 
+## Startup banner
+
+When the PC starts, the PicoMEM displays its banner. Press **S** at the prompt to open Setup; another key or the end of the countdown continues startup.
+
+![Example PicoMEM 2 startup banner](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_boot_banner.png)
+
+This rendered example uses sample values; the lines can vary with the card, configuration and firmware.
+
+| Banner information | Meaning |
+|---|---|
+| BIOS date and `D000` | The option ROM date and its memory segment |
+| `Memory change` | The computer's memory configuration was detected or changed, so the PicoMEM memory map was reset |
+| `ROM`, `Port`, `IRQ` and `Boot Count` | The ROM segment, command I/O port, card interrupt and number of starts since power-on |
+| `Memory`, `MicroSD` and `USB` | Status of PSRAM, the microSD card and the USB host |
+| `Config : Ok` | A status indication; it does not confirm that the saved settings file was read |
+| `Wifi` and `USB devices` | WiFi connection information, when available, and connected USB devices |
+
+After the prompt, the card also reports the memory it added and the disk images mounted. The separate boot prompt can offer keys for choosing a boot device.
+
+## Setup pages
+
+The following images show PicoMEM 2 examples. PicoMEM 1 screens are similar but have different available options. Screens and settings can vary with firmware.
+
 ## Main Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_MAIN2.JPG" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Main page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_main.png)
 
-Display the detected System (Before upgrade) RAM, Number of hloppy and HDD and Hardware IRQ.<br />
+Displays the detected system RAM before expansion, numbers of floppy and hard drives, and PicoMEM IRQ.<br />
 
 If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
@@ -16,7 +39,7 @@ If the PicoMEM IRQ say "0", there is no jumper on the Interrupt header.<br />
 
 ## Memory Menu (RAM/EMS)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_RAM2.jpg" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Memory page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_memory.png)
 
 In this Menu, you can visualize the Memory present in the PC (Conventional (DOS), ROM, UMB) and the reserved/ROM part.<br />
 The PC Memory is divided in Segment (Block of 64KB of Memory), and the PicoMEM can extend it in Block of 16Kb.<br />
@@ -56,7 +79,9 @@ If you want to be an expert in 640Kb Barrier breaking, you can consult the ["Bre
 
 
 ## Disk Menu (HDD/Floppy)
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_DISK2.jpg" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Disk page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_disk.png)
+
+The CD-ROM and MKE CD Port rows are specific to PicoMEM 2. The image names and settings shown are examples.
 
 The PicoMEM can use .IMG Files as Virtual Floppy and/or Hard Disk drive.<br />
 .IMG files are disk binary images, without aditionnal information: (Like Sector, Head, Track)<br />
@@ -71,8 +96,10 @@ The file must have the same name as the image and the extention ".chs"<br />
 then, enter the geometry liek this :<br />
 c,h,s > Example 100,16,31 : 100 cylinders, 16 heads, 31 sectors.<br />
 
-**Warning :** The files name (excluding .img) **must not be longer that 13 Character**.<br />
-              You can select up to 63 FDD or HDD image, support for Sub directory is planned.
+**Names and folders :** Existing image files can have up to 128 characters, including the extension.
+The folder path and file name together can have up to 190 characters.
+Subfolders are supported under the FLOPPY and HDD folders.
+The 13-character limit applies only to the name entered for a **new** hard disk image. The older warning at the bottom of the example screen does not describe the current limit for existing files.
 
  - _**FDD0-1 / HDD0-3 :**_ Select the FDD or HDD Image to mount.
  - _**PicoMEM Boot Code :**_ If you want to use the PC Boot code, disable this option.<br />
@@ -82,14 +109,14 @@ The PicoMEM will clean the first Mb of the image and add a default MBR sector.<b
 
 ## Audio Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_AUDIO.jpg" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Audio page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_audio.png)
 
 You can enable/configure some sound card emulation via this menu.<br />
 **WARNING** More recent audio emulation like SB, GUS, General MIDI can only be enabled via pminit<br />
 
 ## Menu "Other" (Wifi/Diverse)
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_OTHER2.jpg" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Other page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_other.png)
 
 ### NE2000<br />
 
@@ -99,7 +126,7 @@ Be carefull as the XTIDE use also the Port 300h by default. Some Real time Clock
   **IRQ** : Define the Interrupt number to be used for NE2000. <br />
 This Interrupt should be different than the PicoMEM Hardware IRQ, to allow other fonction to work.<br />
 However, if you don't want to use other fonction with Interrupt, use the same IRQ will increase the compatibility.<br />
-> To use NE2000 under windows, set the Pico IRQ to 3 and NE2000 to 3, network should be recognized (Windows 95/98)
+> NE2000 is expected to work under Windows 95, but has not been tested there.
 
 **NE2000 emulation is done through the Wifi :** Place the SSID and password on a wifi.txt file on the SD ROOT.<br />
 The Pi Pico Wifi chip is not really strong and in case of metal case, the wifi signal is reduced.<br />
@@ -130,8 +157,8 @@ It is the RTC used in the SixPackPlus V1 Board.<br />
 On the PicoMEM 1, the date/time is cleared when the PicoMEM is turned off, you can keep the time if the 'PicoMEM is powered via USB.<br />
 On the PicoMEM 2, the Clock is saved by a battery.<br />
 
-On the PicoMEM 2 (Firmware after June 2026), you can directly add the GLaTICK ROM emulation for a direct BIOS/DOS time support.<br />
-You can dowload the GLaTICK BIOS here : https://github.com/640-KB/GLaTICK/releases<br />
+On PicoMEM 1 or 2 firmware supporting ROM files, you can add the GLaTICK ROM for BIOS/DOS time support. It replaces ASTCLOCK when configured with the RTC enabled.<br />
+You can download the GLaTICK BIOS here : https://github.com/640-KB/GLaTICK/releases<br />
 Take the first ROM image : MM58167, RP5C15<br />
 
 config.txt can then look like this : <br />
@@ -140,7 +167,7 @@ config.txt can then look like this : <br />
 
 ## Tools Menu
 
-<a href="url"><img src="https://github.com/FreddyVRetro/ISA-PicoMEM/blob/main/jpg/BIOS_TOOLS.jpg" align="middle" height=60% width=60% ></a>
+![PicoMEM 2 Setup Tools page](https://raw.githubusercontent.com/FreddyVRetro/ISA-PicoMEM/main/jpg/wiki_pm2_setup_tools.png)
 
 ## Other Infos
 
