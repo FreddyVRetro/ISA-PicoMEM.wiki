@@ -18,7 +18,7 @@ This rendered example uses sample values; the lines can vary with the card, conf
 | `Memory change` | The computer's memory configuration was detected or changed, so the PicoMEM memory map was reset |
 | `ROM`, `Port`, `IRQ` and `Boot Count` | The ROM segment, command I/O port, card interrupt and number of starts since power-on |
 | `Memory`, `MicroSD` and `USB` | Status of PSRAM, the microSD card and the USB host |
-| `Config : Ok` | A status indication; it does not confirm that the saved settings file was read |
+| `Config : Ok` | A status indication; it confirm that the saved settings file was read |
 | `Wifi` and `USB devices` | WiFi connection information, when available, and connected USB devices |
 
 After the prompt, the card also reports the memory it added and the disk images mounted. The separate boot prompt can offer keys for choosing a boot device.
