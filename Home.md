@@ -4,17 +4,39 @@ This Wiki contains information about the PicoMEM.
 
 ## Getting started
 
-You may need to **update your board to the latest firmware**.<br />
-The firmware directory contains the latest firmware, programming instructions and revision history.<br />
-https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/firmware
+### 1. Check your board and firmware
 
-Then, prepare a **microSD card** with folders, images and configuration files.<br />
-Instructions on how to configure a MicroSD can be found under the Github images folder:<br />
-https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images<br />
+Identify your PicoMEM model and use the firmware intended for that board. Follow the programming instructions if an update is needed.
 
-See [Configuration files](Configuration-files.md) for the BIOS base address and other settings.
+**[Firmware downloads, update instructions and release notes](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/firmware)**
 
-See [BIOS Setup usage](BIOS-Setup-usage.md) for the startup banner and Setup pages.
+### 2. Prepare the microSD card
+
+Format the card as FAT16, FAT32 or exFAT. Create `FLOPPY` and `HDD` folders in its root and copy your disk images into them. PicoMEM 2 can also use a `CDROM` folder for CD images. For a first boot, use a bootable DOS floppy or a prepared hard disk image.
+
+**[Disk images and microSD preparation instructions](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images)**
+
+You normally choose your drives in Setup, not in a text file. If your computer needs a different BIOS address or other startup settings, see [Configuration files](Configuration-files.md). Also check [Computer-specific configurations](Computer-specific-configurations.md) for advice about your machine.
+
+### 3. Install the card
+
+Switch off and unplug the PC before fitting the card, inserting the microSD card or changing jumpers. Check the IRQ jumpers for your board and make sure its I/O ports and memory window do not conflict with another adapter; see the resource guidance below.
+
+### 4. Open Setup and choose your disks
+
+Switch on the PC and press **S** when the PicoMEM banner appears. Check the **Main** page, then open **Disk** and select your floppy and/or hard disk images. Leave optional emulated devices disabled initially. Press **Esc** to save and leave Setup.
+
+See [BIOS Setup usage](BIOS-Setup-usage.md) for the banner, screenshots and settings. If another disk BIOS such as XTIDE should handle booting, check the **PicoMEM Boot Code** setting.
+
+### 5. Boot DOS
+
+Boot from your prepared hard disk image, or press **A** at the PicoMEM boot prompt to boot from a mounted floppy image. A newly created empty hard disk image still needs partitioning and formatting: boot from a DOS floppy, then use `FDISK` and `FORMAT` as you would with a real disk.
+
+### 6. Add the drivers and features you need
+
+Copy the DOS utilities to your DOS drive and follow the instructions for the features you want. For example, `PMINIT` initializes sound devices and can install disk-swap shortcuts; EMS, the DOS mouse and networking use their own drivers. Enable features one at a time and check for resource conflicts.
+
+**[Driver and utility downloads](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/drivers)** - **[Driver setup and usage](PicoMEM-Drivers.md)**
 
 For the optional PicoMEM 2 OLED and buttons, see [PicoMEM 2 front panel](PicoMEM-2-Front-Panel.md).
 
