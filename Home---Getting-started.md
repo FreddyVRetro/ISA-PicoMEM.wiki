@@ -1,4 +1,4 @@
-## Getting started
+# Home / Getting started
 
 ### 1. Check your board and firmware
 
