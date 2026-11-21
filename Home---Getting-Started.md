@@ -1,7 +1,3 @@
-# ISA PicoMEM wiki
-
-This Wiki contains information about the PicoMEM.
-
 ## Getting started
 
 ### 1. Check your board and firmware
