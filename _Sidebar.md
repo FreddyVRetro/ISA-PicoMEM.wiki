@@ -1,6 +1,6 @@
 ## Getting started
 
-- [[Home / Getting started|Home---Getting-started]]
+- [[Home / Getting started|Home]]
 - [[BIOS Setup usage]]
 - [[Configuration files]]
 
@@ -21,3 +21,9 @@
 - [[PicoMEM FAQ]]
 - [[Audio Compatibility]]
 - [[Computer specific configurations]]
+
+## Resources
+
+- [Drivers](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/drivers)
+- [Firmware](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/firmware)
+- [Images](https://github.com/FreddyVRetro/ISA-PicoMEM/tree/main/images)
