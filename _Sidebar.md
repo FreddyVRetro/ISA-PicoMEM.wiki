@@ -16,6 +16,12 @@
 - [[PicoMEM 2 Front Panel]]
 - [[Web Interface (Not available)]]
 
+## Operating systems
+
+- [[DOS]]
+- [[Windows 3.x]]
+- [[Windows 95]]
+
 ## Help and compatibility
 
 - [[PicoMEM FAQ]]

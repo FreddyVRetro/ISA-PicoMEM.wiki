@@ -26,7 +26,7 @@ For custom firmware builds, `PICOMEM_PM_SERVER` must be `ON`.
    PM_IP 192.168.1.50
    ```
 
-   Replace the example address with a free address on your network.
+   Replace the example address with a free address on your network.<br />
    Choose one outside your router's DHCP pool, or reserve it on the router.
    The address must be different from the retro PC's NE2000/mTCP address.
    PicoMEM uses a static address, not DHCP.
@@ -78,10 +78,34 @@ It is unavailable while SPI PSRAM is being used to emulate memory.
 
 ### Audio
 
-Shows the audio master setting, MIDI renderer and audio-device status.
-The table displays each device's status, base port and IRQ where applicable.
-**Playing** means the device is currently marked active by the audio mixer.
-This page is for viewing status, not changing audio settings.
+Change audio and MIDI settings here; available controls depend on the build.
+
+**Audio configuration**
+
+- **Output:** select Off, Jack, Bluetooth or USB.
+- **Device table:** view status, volume, port and IRQ.
+- **Volume:** changes apply immediately. CMS, Tandy, Mindscape and Covox
+  share the PSG volume.
+- **Save to config:** save the current configuration to `PICOMEM.CFG`,
+  not `config.txt`.
+
+A `VOLUME` line in `config.txt` sets the initial level again when the
+configuration loads.
+
+**Midi Configuration**
+
+- Change MIDI status, input, output, renderer and TinySoundFont's maximum
+  voices.
+- Changes apply immediately, but input and output routing are not saved
+  across restarts.
+- After changing the voice limit, switch renderers away and back to apply it
+  to a running synth.
+
+**USB:** USB audio and USB Device MIDI require device mode on the shared
+port. Disconnect host peripherals before switching. After choosing another
+audio output, USB host devices return on the next PC boot.
+
+`PM_WEB ro` in `config.txt` prevents changes and saves.
 
 ### USB/Devices
 
