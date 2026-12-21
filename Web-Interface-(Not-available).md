@@ -7,7 +7,6 @@ and select floppy or CD-ROM images from a browser on your local network.
 The Web interface is currently available only for PicoMEM 2 and has not
 been published yet. You need development firmware with the Web server
 enabled.
-For custom firmware builds, `PICOMEM_PM_SERVER` must be `ON`.
 
 1. Configure PicoMEM's Wi-Fi connection. Create `wifi.txt` in the root of
    the microSD card, with your network name on the first line and password
